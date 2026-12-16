@@ -1,0 +1,81 @@
+table Calendar
+	dataCategory: Time
+	lineageTag: a392d7a1-37c4-4a6f-a17b-2fec9bc9a2aa
+
+	column 'Date'
+		dataType: dateTime
+		isKey
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: Date
+		lineageTag: 93c4fda0-871a-4113-a0b1-8a2fae1ec6ad
+
+	column 'Year'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Year
+		lineageTag: 60cace5c-382f-4d2b-9dbf-cd82f67a8289
+
+	column 'Quarter'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Quarter
+		lineageTag: f43482a6-89d8-450b-981c-ac8854de69e0
+
+	column 'Year-Quarter'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Year-Quarter
+		sortByColumn: 'Year-Quarter Sort'
+		lineageTag: 9b5a1f91-21c7-4a13-9e70-5c1a74d35e73
+
+	column 'Year-Quarter Sort'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Year-Quarter Sort
+		lineageTag: aa993300-cb18-4168-985d-97a756316733
+
+	column 'Month Number'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Month Number
+		lineageTag: 1f385f85-33f6-49ce-80db-64d4484862d3
+
+	column 'Month'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Month
+		sortByColumn: 'Month Number'
+		lineageTag: f30ed506-f196-4b30-a96d-e8ffe3b22374
+
+	column 'Year-Month'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Year-Month
+		lineageTag: 34cb108e-c4d4-4558-a30d-0710c4990028
+
+	partition Calendar = m
+		mode: import
+		source =
+				let
+				    StartDate = Date.StartOfYear(List.Min(Opportunities[Created Date])),
+				    EndDate = Date.EndOfYear(List.Max(Opportunities[Created Date])),
+				    Dates = List.Dates(StartDate, Duration.Days(EndDate - StartDate) + 1, #duration(1, 0, 0, 0)),
+				    ToTable = Table.FromList(Dates, Splitter.SplitByNothing(), {"Date"}),
+				    Typed = Table.TransformColumnTypes(ToTable, {{"Date", type date}}),
+				    AddYear = Table.AddColumn(Typed, "Year", each Date.Year([Date]), Int64.Type),
+				    AddQuarter = Table.AddColumn(AddYear, "Quarter", each "Q" & Text.From(Date.QuarterOfYear([Date])), type text),
+				    AddYQ = Table.AddColumn(AddQuarter, "Year-Quarter", each Text.From([Year]) & " " & [Quarter], type text),
+				    AddYQSort = Table.AddColumn(AddYQ, "Year-Quarter Sort", each [Year] * 10 + Date.QuarterOfYear([Date]), Int64.Type),
+				    AddMonthNo = Table.AddColumn(AddYQSort, "Month Number", each Date.Month([Date]), Int64.Type),
+				    AddMonth = Table.AddColumn(AddMonthNo, "Month", each Date.ToText([Date], "MMM", "en-US"), type text),
+				    AddYM = Table.AddColumn(AddMonth, "Year-Month", each Date.ToText([Date], "yyyy-MM", "en-US"), type text)
+				in
+				    AddYM
+
+	annotation PBI_ResultType = Table

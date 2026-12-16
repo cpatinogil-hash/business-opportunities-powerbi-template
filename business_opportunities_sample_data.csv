@@ -1,0 +1,521 @@
+BO_ID,Account,BO_Name,Industry,Region,Country,KAM,Product_Line,Lead_Source,Stage,Stage_Group,Created_Date,Close_Date,Amount_USD,Probability
+BO-1001,Pacific Logistics,Pacific Logistics - Analytics Platform,Telecom,LATAM,Chile,Andres Rojas,Analytics Platform,Event,Lost,Closed,2025-01-01,2025-02-21,79500,0
+BO-1002,Lumen Health,Lumen Health - Cloud Services,Healthcare,LATAM,Argentina,Laura Gomez,Cloud Services,Referral,Lost,Closed,2025-01-02,2025-03-19,38000,0
+BO-1003,Pacific Labs,Pacific Labs - Support & Training,Financial Services,LATAM,Chile,Daniel Silva,Support & Training,Partner,Won,Closed,2025-01-12,2025-04-03,11500,100
+BO-1004,Nova Pharma,Nova Pharma - Support & Training,Financial Services,LATAM,Mexico,Emily Carter,Support & Training,Inbound Web,Won,Closed,2025-01-17,2025-05-18,8000,100
+BO-1005,Delta Foods,Delta Foods - Consulting,Telecom,LATAM,Chile,Daniel Silva,Consulting,Partner,Lost,Closed,2025-01-18,2025-03-23,10000,0
+BO-1006,Lumen Motors,Lumen Motors - Analytics Platform,Retail,North America,USA,Emily Carter,Analytics Platform,Inbound Web,Lost,Closed,2025-01-20,2025-06-04,84500,0
+BO-1007,Silver Health,Silver Health - Consulting,Telecom,LATAM,Chile,Daniel Silva,Consulting,Outbound,Lost,Closed,2025-01-21,2025-04-30,21000,0
+BO-1008,Lumen Health,Lumen Health - Cloud Services,Logistics,North America,USA,Valentina Ruiz,Cloud Services,Inbound Web,Won,Closed,2025-01-22,2025-03-17,61500,100
+BO-1009,Pacific Labs,Pacific Labs - Cloud Services,Financial Services,LATAM,Chile,Andres Rojas,Cloud Services,Partner,Open,Active,2025-01-24,2027-02-03,36500,10
+BO-1010,Pacific Labs,Pacific Labs - Cloud Services,Energy,LATAM,Chile,Andres Rojas,Cloud Services,Partner,Won,Closed,2025-02-11,2025-05-15,49500,100
+BO-1011,Atlas Systems,Atlas Systems - Analytics Platform,Telecom,APAC,Australia,James Walker,Analytics Platform,Outbound,Lost,Closed,2025-02-13,2025-04-03,52500,0
+BO-1012,Blue Group,Blue Group - Analytics Platform,Retail,North America,Canada,Valentina Ruiz,Analytics Platform,Outbound,Won,Closed,2025-02-18,2025-04-16,111500,100
+BO-1013,Silver Retail,Silver Retail - Support & Training,Telecom,APAC,Australia,James Walker,Support & Training,Inbound Web,Lost,Closed,2025-02-20,2025-06-28,13000,0
+BO-1014,Quantum Pharma,Quantum Pharma - Analytics Platform,Logistics,APAC,Australia,Andres Rojas,Analytics Platform,Event,Lost,Closed,2025-02-22,2025-05-31,31500,0
+BO-1015,Orion Group,Orion Group - Data Integration,Healthcare,North America,USA,Valentina Ruiz,Data Integration,Partner,Lost,Closed,2025-02-24,2025-05-04,31500,0
+BO-1016,Silver Bank,Silver Bank - Consulting,Retail,APAC,Australia,James Walker,Consulting,Partner,Won,Closed,2025-02-25,2025-07-08,11500,100
+BO-1017,Quantum Pharma,Quantum Pharma - Cloud Services,Energy,North America,USA,Valentina Ruiz,Cloud Services,Inbound Web,Won,Closed,2025-02-28,2025-04-26,35000,100
+BO-1018,Lumen Retail,Lumen Retail - Data Integration,Manufacturing,LATAM,Mexico,Daniel Silva,Data Integration,Outbound,Won,Closed,2025-03-02,2025-04-09,43000,100
+BO-1019,Pacific Logistics,Pacific Logistics - Consulting,Healthcare,LATAM,Brazil,Andres Rojas,Consulting,Referral,Won,Closed,2025-03-04,2025-04-01,31000,100
+BO-1020,Blue Pharma,Blue Pharma - Analytics Platform,Telecom,North America,USA,Emily Carter,Analytics Platform,Referral,Lost,Closed,2025-03-06,2025-04-29,125000,0
+BO-1021,Summit Retail,Summit Retail - Data Integration,Manufacturing,Europe,UK,Lucas Pereira,Data Integration,Inbound Web,Won,Closed,2025-03-06,2025-05-11,60000,100
+BO-1022,Vertex Systems,Vertex Systems - Analytics Platform,Retail,North America,Canada,Daniel Silva,Analytics Platform,Outbound,Lost,Closed,2025-03-06,2025-05-16,76500,0
+BO-1023,Vertex Systems,Vertex Systems - Data Integration,Logistics,LATAM,Colombia,Laura Gomez,Data Integration,Partner,Lost,Closed,2025-03-08,2025-04-09,14500,0
+BO-1024,Quantum Pharma,Quantum Pharma - Consulting,Financial Services,LATAM,Argentina,Laura Gomez,Consulting,Outbound,Won,Closed,2025-03-15,2025-05-18,19000,100
+BO-1025,Nova Systems,Nova Systems - Analytics Platform,Healthcare,Europe,Portugal,Emily Carter,Analytics Platform,Partner,Won,Closed,2025-03-15,2025-06-29,45000,100
+BO-1026,Vertex Pharma,Vertex Pharma - Data Integration,Manufacturing,LATAM,Argentina,Daniel Silva,Data Integration,Partner,Won,Closed,2025-03-16,2025-06-29,36500,100
+BO-1027,Blue Telecom,Blue Telecom - Analytics Platform,Retail,Europe,Spain,Sofia Martins,Analytics Platform,Event,Won,Closed,2025-03-19,2025-05-29,34000,100
+BO-1028,Lumen Telecom,Lumen Telecom - Support & Training,Telecom,North America,USA,Valentina Ruiz,Support & Training,Outbound,Open,Active,2025-03-20,2027-03-30,17000,10
+BO-1029,Blue Group,Blue Group - Data Integration,Healthcare,Europe,Spain,Lucas Pereira,Data Integration,Partner,Lost,Closed,2025-03-23,2025-08-20,36000,0
+BO-1030,Pacific Systems,Pacific Systems - Analytics Platform,Energy,LATAM,Argentina,Andres Rojas,Analytics Platform,Outbound,Won,Closed,2025-03-25,2025-08-20,54000,100
+BO-1031,Atlas Systems,Atlas Systems - Analytics Platform,Manufacturing,North America,USA,Valentina Ruiz,Analytics Platform,Partner,Lost,Closed,2025-03-26,2025-07-25,38500,0
+BO-1032,Atlas Systems,Atlas Systems - Data Integration,Energy,LATAM,Argentina,Laura Gomez,Data Integration,Outbound,Lost,Closed,2025-03-27,2025-08-13,11000,0
+BO-1033,Delta Pharma,Delta Pharma - Cloud Services,Healthcare,North America,Canada,Emily Carter,Cloud Services,Referral,Lost,Closed,2025-03-29,2025-07-07,59500,0
+BO-1034,Orion Group,Orion Group - Data Integration,Energy,North America,USA,Valentina Ruiz,Data Integration,Event,Won,Closed,2025-04-01,2025-08-06,27500,100
+BO-1035,Nova Pharma,Nova Pharma - Data Integration,Logistics,North America,Canada,Valentina Ruiz,Data Integration,Inbound Web,Won,Closed,2025-04-03,2025-06-03,33000,100
+BO-1036,Summit Retail,Summit Retail - Analytics Platform,Energy,APAC,Japan,Laura Gomez,Analytics Platform,Referral,Open,Active,2025-04-04,2027-01-25,30000,10
+BO-1037,Summit Systems,Summit Systems - Data Integration,Healthcare,North America,Canada,Valentina Ruiz,Data Integration,Outbound,Won,Closed,2025-04-06,2025-07-03,37000,100
+BO-1038,Blue Retail,Blue Retail - Data Integration,Energy,LATAM,Colombia,Andres Rojas,Data Integration,Referral,Lost,Closed,2025-04-07,2025-05-10,46000,0
+BO-1039,Pacific Retail,Pacific Retail - Analytics Platform,Energy,Europe,Spain,Lucas Pereira,Analytics Platform,Referral,Lost,Closed,2025-04-07,2025-08-30,48000,0
+BO-1040,Pacific Energy,Pacific Energy - Analytics Platform,Retail,North America,USA,Emily Carter,Analytics Platform,Outbound,Won,Closed,2025-04-11,2025-07-24,132000,100
+BO-1041,Pacific Logistics,Pacific Logistics - Consulting,Manufacturing,LATAM,Brazil,Andres Rojas,Consulting,Inbound Web,Lost,Closed,2025-04-12,2025-07-07,38000,0
+BO-1042,Iron Group,Iron Group - Analytics Platform,Logistics,LATAM,Colombia,Andres Rojas,Analytics Platform,Outbound,Won,Closed,2025-04-13,2025-05-19,51000,100
+BO-1043,Vertex Pharma,Vertex Pharma - Analytics Platform,Logistics,Europe,Spain,Andres Rojas,Analytics Platform,Inbound Web,Lost,Closed,2025-04-13,2025-08-22,42000,0
+BO-1044,Delta Pharma,Delta Pharma - Consulting,Energy,LATAM,Mexico,Daniel Silva,Consulting,Event,Won,Closed,2025-04-14,2025-09-05,35000,100
+BO-1045,Pacific Logistics,Pacific Logistics - Analytics Platform,Telecom,North America,USA,Emily Carter,Analytics Platform,Event,Lost,Closed,2025-04-14,2025-05-28,66000,0
+BO-1046,Nova Foods,Nova Foods - Analytics Platform,Financial Services,Europe,UK,Sofia Martins,Analytics Platform,Inbound Web,Lost,Closed,2025-04-16,2025-06-08,19500,0
+BO-1047,Summit Systems,Summit Systems - Cloud Services,Healthcare,North America,Canada,Valentina Ruiz,Cloud Services,Outbound,Won,Closed,2025-04-19,2025-07-14,47000,100
+BO-1048,Pacific Systems,Pacific Systems - Analytics Platform,Telecom,LATAM,Chile,Sofia Martins,Analytics Platform,Event,Lost,Closed,2025-04-19,2025-08-04,73500,0
+BO-1049,Pacific Logistics,Pacific Logistics - Cloud Services,Manufacturing,APAC,Japan,James Walker,Cloud Services,Inbound Web,Won,Closed,2025-04-22,2025-08-02,52500,100
+BO-1050,Pacific Labs,Pacific Labs - Consulting,Healthcare,LATAM,Colombia,Laura Gomez,Consulting,Referral,Lost,Closed,2025-04-25,2025-07-22,17500,0
+BO-1051,Pacific Labs,Pacific Labs - Consulting,Manufacturing,LATAM,Brazil,Laura Gomez,Consulting,Referral,Lost,Closed,2025-04-26,2025-05-22,16000,0
+BO-1052,Quantum Group,Quantum Group - Data Integration,Retail,Europe,Germany,Lucas Pereira,Data Integration,Inbound Web,Lost,Closed,2025-04-27,2025-06-30,29000,0
+BO-1053,Blue Retail,Blue Retail - Analytics Platform,Healthcare,Europe,Spain,Sofia Martins,Analytics Platform,Referral,Won,Closed,2025-04-27,2025-09-24,114000,100
+BO-1054,Blue Group,Blue Group - Analytics Platform,Energy,Europe,UK,Sofia Martins,Analytics Platform,Inbound Web,Lost,Closed,2025-04-28,2025-09-22,151500,0
+BO-1055,Pacific Logistics,Pacific Logistics - Cloud Services,Retail,APAC,Singapore,Laura Gomez,Cloud Services,Inbound Web,Won,Closed,2025-04-29,2025-09-23,96000,100
+BO-1056,Quantum Telecom,Quantum Telecom - Analytics Platform,Telecom,Europe,Germany,Laura Gomez,Analytics Platform,Referral,Won,Closed,2025-05-01,2025-08-29,74500,100
+BO-1057,Delta Retail,Delta Retail - Consulting,Logistics,LATAM,Brazil,Laura Gomez,Consulting,Inbound Web,Won,Closed,2025-05-05,2025-09-19,70500,100
+BO-1058,Orion Bank,Orion Bank - Analytics Platform,Energy,APAC,Singapore,James Walker,Analytics Platform,Referral,Lost,Closed,2025-05-07,2025-08-16,36000,0
+BO-1059,Silver Retail,Silver Retail - Data Integration,Manufacturing,APAC,Japan,James Walker,Data Integration,Outbound,Won,Closed,2025-05-08,2025-09-21,29500,100
+BO-1060,Iron Group,Iron Group - Support & Training,Telecom,North America,USA,Valentina Ruiz,Support & Training,Outbound,Lost,Closed,2025-05-09,2025-07-29,3500,0
+BO-1061,Delta Labs,Delta Labs - Analytics Platform,Financial Services,LATAM,Argentina,Laura Gomez,Analytics Platform,Inbound Web,Won,Closed,2025-05-10,2025-08-14,47500,100
+BO-1062,Terra Systems,Terra Systems - Cloud Services,Healthcare,LATAM,Brazil,Laura Gomez,Cloud Services,Partner,Won,Closed,2025-05-11,2025-09-10,21500,100
+BO-1063,Summit Retail,Summit Retail - Support & Training,Manufacturing,Europe,Spain,Lucas Pereira,Support & Training,Partner,Won,Closed,2025-05-11,2025-07-15,5000,100
+BO-1064,Delta Systems,Delta Systems - Consulting,Manufacturing,APAC,Singapore,James Walker,Consulting,Referral,Lost,Closed,2025-05-12,2025-06-21,64500,0
+BO-1065,Cobalt Bank,Cobalt Bank - Cloud Services,Energy,LATAM,Chile,Andres Rojas,Cloud Services,Inbound Web,Won,Closed,2025-05-12,2025-06-23,31500,100
+BO-1066,Blue Pharma,Blue Pharma - Consulting,Financial Services,LATAM,Chile,Laura Gomez,Consulting,Event,Lost,Closed,2025-05-14,2025-06-19,9000,0
+BO-1067,Quantum Pharma,Quantum Pharma - Support & Training,Telecom,Europe,Portugal,Sofia Martins,Support & Training,Referral,Open,Active,2025-05-19,2027-01-29,4000,40
+BO-1068,Blue Telecom,Blue Telecom - Consulting,Logistics,Europe,Germany,Lucas Pereira,Consulting,Event,Lost,Closed,2025-05-19,2025-06-18,15500,0
+BO-1069,Atlas Systems,Atlas Systems - Consulting,Financial Services,LATAM,Mexico,Daniel Silva,Consulting,Partner,Won,Closed,2025-05-21,2025-08-14,13000,100
+BO-1070,Vertex Pharma,Vertex Pharma - Support & Training,Telecom,Europe,Portugal,Lucas Pereira,Support & Training,Inbound Web,Won,Closed,2025-05-23,2025-10-01,8000,100
+BO-1071,Silver Retail,Silver Retail - Consulting,Telecom,APAC,Australia,Daniel Silva,Consulting,Partner,Lost,Closed,2025-05-25,2025-08-26,21500,0
+BO-1072,Blue Pharma,Blue Pharma - Cloud Services,Logistics,APAC,Australia,James Walker,Cloud Services,Event,Lost,Closed,2025-05-26,2025-08-30,37000,0
+BO-1073,Pacific Retail,Pacific Retail - Consulting,Financial Services,LATAM,Chile,Daniel Silva,Consulting,Partner,Lost,Closed,2025-05-31,2025-10-10,54000,0
+BO-1074,Blue Health,Blue Health - Analytics Platform,Energy,Europe,UK,James Walker,Analytics Platform,Outbound,Lost,Closed,2025-05-31,2025-10-12,92000,0
+BO-1075,Orion Bank,Orion Bank - Consulting,Energy,North America,Canada,Emily Carter,Consulting,Inbound Web,Won,Closed,2025-06-02,2025-07-27,15000,100
+BO-1076,Blue Telecom,Blue Telecom - Analytics Platform,Financial Services,Europe,Portugal,Lucas Pereira,Analytics Platform,Referral,Lost,Closed,2025-06-05,2025-07-10,63000,0
+BO-1077,Blue Telecom,Blue Telecom - Consulting,Financial Services,Europe,Spain,Sofia Martins,Consulting,Partner,Lost,Closed,2025-06-08,2025-10-12,20500,0
+BO-1078,Nova Labs,Nova Labs - Consulting,Telecom,North America,USA,Valentina Ruiz,Consulting,Partner,Lost,Closed,2025-06-13,2025-07-19,41500,0
+BO-1079,Nova Group,Nova Group - Cloud Services,Retail,APAC,Australia,James Walker,Cloud Services,Partner,Lost,Closed,2025-06-13,2025-10-13,30500,0
+BO-1080,Delta Systems,Delta Systems - Support & Training,Manufacturing,LATAM,Colombia,Valentina Ruiz,Support & Training,Inbound Web,Lost,Closed,2025-06-15,2025-08-10,13000,0
+BO-1081,Cobalt Bank,Cobalt Bank - Support & Training,Manufacturing,North America,Canada,Valentina Ruiz,Support & Training,Inbound Web,Lost,Closed,2025-06-15,2025-07-20,8000,0
+BO-1082,Blue Telecom,Blue Telecom - Consulting,Financial Services,APAC,Singapore,Laura Gomez,Consulting,Inbound Web,Won,Closed,2025-06-20,2025-09-30,31000,100
+BO-1083,Cobalt Group,Cobalt Group - Cloud Services,Manufacturing,LATAM,Brazil,Laura Gomez,Cloud Services,Partner,Negotiation,Active,2025-06-20,2027-03-02,79000,70
+BO-1084,Atlas Systems,Atlas Systems - Analytics Platform,Manufacturing,APAC,Australia,Lucas Pereira,Analytics Platform,Event,Lost,Closed,2025-06-22,2025-08-27,55000,0
+BO-1085,Delta Logistics,Delta Logistics - Cloud Services,Telecom,North America,Canada,Valentina Ruiz,Cloud Services,Inbound Web,Won,Closed,2025-06-23,2025-10-09,91000,100
+BO-1086,Delta Labs,Delta Labs - Analytics Platform,Healthcare,North America,Canada,Valentina Ruiz,Analytics Platform,Outbound,Lost,Closed,2025-06-28,2025-09-11,183000,0
+BO-1087,Blue Health,Blue Health - Data Integration,Healthcare,North America,Canada,Lucas Pereira,Data Integration,Outbound,Negotiation,Active,2025-06-30,2027-03-29,142000,60
+BO-1088,Delta Labs,Delta Labs - Support & Training,Healthcare,LATAM,Brazil,Laura Gomez,Support & Training,Inbound Web,Won,Closed,2025-07-01,2025-10-18,3500,100
+BO-1089,Lumen Health,Lumen Health - Analytics Platform,Telecom,North America,Canada,Valentina Ruiz,Analytics Platform,Inbound Web,Lost,Closed,2025-07-07,2025-11-17,112500,0
+BO-1090,Pacific Energy,Pacific Energy - Consulting,Healthcare,LATAM,Chile,Laura Gomez,Consulting,Inbound Web,Lost,Closed,2025-07-08,2025-08-18,20000,0
+BO-1091,Blue Health,Blue Health - Data Integration,Healthcare,LATAM,Brazil,Daniel Silva,Data Integration,Referral,Negotiation,Active,2025-07-14,2027-03-22,23000,70
+BO-1092,Silver Health,Silver Health - Cloud Services,Logistics,LATAM,Mexico,Lucas Pereira,Cloud Services,Outbound,Lost,Closed,2025-07-14,2025-08-26,42500,0
+BO-1093,Nova Group,Nova Group - Consulting,Manufacturing,APAC,Singapore,Valentina Ruiz,Consulting,Outbound,Lost,Closed,2025-07-15,2025-08-24,26000,0
+BO-1094,Vertex Systems,Vertex Systems - Data Integration,Energy,North America,Canada,Valentina Ruiz,Data Integration,Outbound,Won,Closed,2025-07-15,2025-11-01,37000,100
+BO-1095,Harbor Foods,Harbor Foods - Analytics Platform,Healthcare,APAC,Australia,James Walker,Analytics Platform,Inbound Web,Lost,Closed,2025-07-18,2025-10-25,116000,0
+BO-1096,Nova Foods,Nova Foods - Data Integration,Retail,Europe,Spain,Sofia Martins,Data Integration,Partner,Lost,Closed,2025-07-19,2025-11-12,41000,0
+BO-1097,Pacific Retail,Pacific Retail - Consulting,Financial Services,APAC,Singapore,James Walker,Consulting,Partner,Won,Closed,2025-07-23,2025-08-21,17000,100
+BO-1098,Blue Health,Blue Health - Cloud Services,Manufacturing,North America,Canada,Emily Carter,Cloud Services,Inbound Web,Lost,Closed,2025-07-25,2025-10-11,56500,0
+BO-1099,Cobalt Group,Cobalt Group - Analytics Platform,Manufacturing,North America,USA,Emily Carter,Analytics Platform,Referral,Won,Closed,2025-07-25,2025-10-18,54500,100
+BO-1100,Pacific Systems,Pacific Systems - Cloud Services,Logistics,LATAM,Mexico,Andres Rojas,Cloud Services,Referral,Lost,Closed,2025-07-26,2025-09-25,39500,0
+BO-1101,Atlas Systems,Atlas Systems - Support & Training,Telecom,North America,Canada,Valentina Ruiz,Support & Training,Inbound Web,Won,Closed,2025-07-26,2025-09-13,27000,100
+BO-1102,Vertex Pharma,Vertex Pharma - Data Integration,Logistics,Europe,Portugal,Valentina Ruiz,Data Integration,Outbound,Lost,Closed,2025-07-29,2025-10-07,51500,0
+BO-1103,Silver Bank,Silver Bank - Analytics Platform,Logistics,North America,USA,Laura Gomez,Analytics Platform,Referral,Lost,Closed,2025-07-31,2025-12-28,64500,0
+BO-1104,Delta Foods,Delta Foods - Cloud Services,Energy,APAC,Singapore,James Walker,Cloud Services,Partner,Lost,Closed,2025-08-02,2025-10-10,11000,0
+BO-1105,Andes Foods,Andes Foods - Cloud Services,Retail,Europe,Portugal,Sofia Martins,Cloud Services,Event,Lost,Closed,2025-08-03,2025-09-07,56000,0
+BO-1106,Delta Labs,Delta Labs - Consulting,Manufacturing,LATAM,Brazil,Laura Gomez,Consulting,Referral,Lost,Closed,2025-08-05,2025-09-03,16500,0
+BO-1107,Orion Labs,Orion Labs - Analytics Platform,Retail,LATAM,Brazil,Laura Gomez,Analytics Platform,Outbound,Won,Closed,2025-08-06,2025-12-01,20000,100
+BO-1108,Delta Foods,Delta Foods - Consulting,Healthcare,APAC,Japan,Laura Gomez,Consulting,Inbound Web,Won,Closed,2025-08-07,2025-12-07,10500,100
+BO-1109,Blue Telecom,Blue Telecom - Consulting,Logistics,LATAM,Mexico,Laura Gomez,Consulting,Inbound Web,Won,Closed,2025-08-07,2025-12-08,14500,100
+BO-1110,Blue Health,Blue Health - Cloud Services,Financial Services,LATAM,Mexico,Laura Gomez,Cloud Services,Outbound,Lost,Closed,2025-08-07,2025-09-08,60000,0
+BO-1111,Blue Telecom,Blue Telecom - Analytics Platform,Financial Services,LATAM,Argentina,Laura Gomez,Analytics Platform,Referral,Lost,Closed,2025-08-08,2025-10-02,332500,0
+BO-1112,Orion Group,Orion Group - Consulting,Healthcare,North America,USA,Emily Carter,Consulting,Event,Won,Closed,2025-08-13,2025-12-08,18000,100
+BO-1113,Delta Systems,Delta Systems - Cloud Services,Financial Services,Europe,UK,Lucas Pereira,Cloud Services,Outbound,Won,Closed,2025-08-15,2025-09-15,23000,100
+BO-1114,Quantum Logistics,Quantum Logistics - Analytics Platform,Healthcare,Europe,Spain,Sofia Martins,Analytics Platform,Partner,Won,Closed,2025-08-17,2026-01-04,59500,100
+BO-1115,Lumen Foods,Lumen Foods - Cloud Services,Financial Services,LATAM,Chile,Andres Rojas,Cloud Services,Referral,Negotiation,Active,2025-08-17,2027-02-08,45000,60
+BO-1116,Cobalt Bank,Cobalt Bank - Consulting,Financial Services,Europe,Germany,Sofia Martins,Consulting,Partner,Lost,Closed,2025-08-17,2025-11-25,19500,0
+BO-1117,Cobalt Group,Cobalt Group - Cloud Services,Telecom,LATAM,Brazil,Daniel Silva,Cloud Services,Referral,Won,Closed,2025-08-18,2025-12-19,21500,100
+BO-1118,Quantum Logistics,Quantum Logistics - Consulting,Financial Services,LATAM,Chile,Andres Rojas,Consulting,Event,Lost,Closed,2025-08-19,2025-10-08,16500,0
+BO-1119,Quantum Group,Quantum Group - Analytics Platform,Financial Services,LATAM,Chile,Daniel Silva,Analytics Platform,Event,Lost,Closed,2025-08-20,2025-11-12,104500,0
+BO-1120,Cobalt Logistics,Cobalt Logistics - Cloud Services,Telecom,APAC,Japan,Daniel Silva,Cloud Services,Partner,Lost,Closed,2025-08-21,2025-10-15,57500,0
+BO-1121,Pacific Labs,Pacific Labs - Consulting,Retail,LATAM,Chile,Laura Gomez,Consulting,Inbound Web,Lost,Closed,2025-08-22,2025-11-28,28000,0
+BO-1122,Lumen Retail,Lumen Retail - Cloud Services,Financial Services,North America,Canada,Laura Gomez,Cloud Services,Event,Lost,Closed,2025-08-22,2025-10-29,61000,0
+BO-1123,Nova Foods,Nova Foods - Analytics Platform,Healthcare,Europe,Germany,Lucas Pereira,Analytics Platform,Inbound Web,Won,Closed,2025-08-24,2025-10-09,15000,100
+BO-1124,Atlas Systems,Atlas Systems - Cloud Services,Financial Services,LATAM,Chile,Daniel Silva,Cloud Services,Referral,Lost,Closed,2025-08-24,2025-10-01,73500,0
+BO-1125,Orion Bank,Orion Bank - Cloud Services,Financial Services,North America,Canada,Sofia Martins,Cloud Services,Partner,Won,Closed,2025-08-24,2025-10-05,33000,100
+BO-1126,Summit Retail,Summit Retail - Cloud Services,Financial Services,APAC,Australia,Sofia Martins,Cloud Services,Outbound,Lost,Closed,2025-08-26,2025-11-22,95000,0
+BO-1127,Summit Systems,Summit Systems - Data Integration,Financial Services,LATAM,Mexico,Valentina Ruiz,Data Integration,Inbound Web,Won,Closed,2025-08-29,2025-11-25,63500,100
+BO-1128,Quantum Pharma,Quantum Pharma - Cloud Services,Healthcare,Europe,UK,Sofia Martins,Cloud Services,Outbound,Won,Closed,2025-08-30,2025-10-24,108500,100
+BO-1129,Nova Foods,Nova Foods - Cloud Services,Healthcare,LATAM,Colombia,Andres Rojas,Cloud Services,Event,Lost,Closed,2025-09-02,2025-10-17,99500,0
+BO-1130,Vertex Systems,Vertex Systems - Consulting,Manufacturing,LATAM,Chile,Laura Gomez,Consulting,Event,Won,Closed,2025-09-02,2025-12-13,34500,100
+BO-1131,Orion Bank,Orion Bank - Cloud Services,Healthcare,Europe,UK,Lucas Pereira,Cloud Services,Referral,Won,Closed,2025-09-02,2025-10-31,80000,100
+BO-1132,Vertex Labs,Vertex Labs - Consulting,Financial Services,LATAM,Argentina,Daniel Silva,Consulting,Referral,Lost,Closed,2025-09-03,2026-01-09,21500,0
+BO-1133,Nova Labs,Nova Labs - Cloud Services,Retail,North America,USA,Emily Carter,Cloud Services,Inbound Web,Lost,Closed,2025-09-04,2025-12-15,34500,0
+BO-1134,Iron Group,Iron Group - Analytics Platform,Energy,Europe,UK,Lucas Pereira,Analytics Platform,Referral,Lost,Closed,2025-09-04,2025-10-03,185500,0
+BO-1135,Delta Systems,Delta Systems - Analytics Platform,Energy,North America,Canada,Valentina Ruiz,Analytics Platform,Referral,Won,Closed,2025-09-04,2025-11-03,62500,100
+BO-1136,Vertex Motors,Vertex Motors - Data Integration,Manufacturing,LATAM,Chile,Andres Rojas,Data Integration,Referral,Lost,Closed,2025-09-05,2026-01-10,24000,0
+BO-1137,Terra Telecom,Terra Telecom - Analytics Platform,Retail,LATAM,Colombia,Daniel Silva,Analytics Platform,Inbound Web,Won,Closed,2025-09-05,2025-11-07,148500,100
+BO-1138,Atlas Systems,Atlas Systems - Cloud Services,Financial Services,North America,Canada,Valentina Ruiz,Cloud Services,Referral,Won,Closed,2025-09-05,2025-10-18,22500,100
+BO-1139,Orion Labs,Orion Labs - Analytics Platform,Retail,APAC,Japan,James Walker,Analytics Platform,Event,Lost,Closed,2025-09-06,2025-10-22,102500,0
+BO-1140,Orion Health,Orion Health - Data Integration,Healthcare,LATAM,Argentina,Daniel Silva,Data Integration,Outbound,Won,Closed,2025-09-07,2025-11-16,35500,100
+BO-1141,Delta Systems,Delta Systems - Data Integration,Healthcare,LATAM,Mexico,Valentina Ruiz,Data Integration,Referral,Won,Closed,2025-09-08,2025-11-10,38500,100
+BO-1142,Silver Bank,Silver Bank - Cloud Services,Manufacturing,APAC,Japan,James Walker,Cloud Services,Inbound Web,Lost,Closed,2025-09-08,2025-12-18,26000,0
+BO-1143,Blue Health,Blue Health - Support & Training,Logistics,APAC,Australia,Andres Rojas,Support & Training,Event,Lost,Closed,2025-09-14,2025-12-20,10500,0
+BO-1144,Orion Logistics,Orion Logistics - Analytics Platform,Telecom,Europe,Portugal,Valentina Ruiz,Analytics Platform,Outbound,Won,Closed,2025-09-15,2026-02-08,74000,100
+BO-1145,Lumen Foods,Lumen Foods - Data Integration,Energy,LATAM,Brazil,Laura Gomez,Data Integration,Referral,Won,Closed,2025-09-16,2025-10-18,14000,100
+BO-1146,Blue Retail,Blue Retail - Support & Training,Retail,North America,Canada,Emily Carter,Support & Training,Outbound,Lost,Closed,2025-09-16,2025-11-28,8500,0
+BO-1147,Blue Telecom,Blue Telecom - Cloud Services,Healthcare,North America,USA,Emily Carter,Cloud Services,Inbound Web,Won,Closed,2025-09-19,2025-12-25,171000,100
+BO-1148,Blue Health,Blue Health - Analytics Platform,Retail,North America,Canada,Emily Carter,Analytics Platform,Referral,Lost,Closed,2025-09-20,2025-12-23,44000,0
+BO-1149,Nova Pharma,Nova Pharma - Data Integration,Telecom,Europe,Spain,Emily Carter,Data Integration,Referral,Lost,Closed,2025-09-20,2025-11-25,48500,0
+BO-1150,Pacific Energy,Pacific Energy - Analytics Platform,Manufacturing,North America,Canada,Valentina Ruiz,Analytics Platform,Inbound Web,Lost,Closed,2025-09-21,2026-01-18,56000,0
+BO-1151,Silver Retail,Silver Retail - Cloud Services,Manufacturing,North America,USA,Emily Carter,Cloud Services,Inbound Web,Lost,Closed,2025-09-23,2026-01-13,42500,0
+BO-1152,Atlas Systems,Atlas Systems - Data Integration,Telecom,Europe,Portugal,Sofia Martins,Data Integration,Outbound,Won,Closed,2025-09-23,2026-02-07,20500,100
+BO-1153,Delta Pharma,Delta Pharma - Cloud Services,Telecom,LATAM,Colombia,Laura Gomez,Cloud Services,Inbound Web,Won,Closed,2025-09-28,2025-11-18,86000,100
+BO-1154,Summit Foods,Summit Foods - Analytics Platform,Energy,LATAM,Argentina,Andres Rojas,Analytics Platform,Referral,Lost,Closed,2025-09-29,2025-12-14,33000,0
+BO-1155,Blue Health,Blue Health - Cloud Services,Energy,Europe,Portugal,Lucas Pereira,Cloud Services,Event,Won,Closed,2025-09-30,2026-02-15,46500,100
+BO-1156,Lumen Motors,Lumen Motors - Analytics Platform,Retail,LATAM,Colombia,Laura Gomez,Analytics Platform,Partner,Lost,Closed,2025-09-30,2026-02-12,49000,0
+BO-1157,Summit Telecom,Summit Telecom - Cloud Services,Logistics,LATAM,Colombia,Andres Rojas,Cloud Services,Outbound,Lost,Closed,2025-10-04,2025-12-30,95500,0
+BO-1158,Lumen Telecom,Lumen Telecom - Cloud Services,Manufacturing,LATAM,Colombia,Daniel Silva,Cloud Services,Inbound Web,Lost,Closed,2025-10-04,2026-02-28,57000,0
+BO-1159,Harbor Foods,Harbor Foods - Support & Training,Financial Services,LATAM,Mexico,Andres Rojas,Support & Training,Referral,Lost,Closed,2025-10-06,2026-01-23,6500,0
+BO-1160,Delta Retail,Delta Retail - Consulting,Energy,LATAM,Chile,Andres Rojas,Consulting,Partner,Won,Closed,2025-10-06,2026-02-15,24500,100
+BO-1161,Orion Labs,Orion Labs - Consulting,Healthcare,LATAM,Mexico,Andres Rojas,Consulting,Partner,Lost,Closed,2025-10-07,2025-12-01,3000,0
+BO-1162,Andes Foods,Andes Foods - Analytics Platform,Retail,LATAM,Colombia,Laura Gomez,Analytics Platform,Referral,Won,Closed,2025-10-09,2026-01-20,50500,100
+BO-1163,Delta Pharma,Delta Pharma - Analytics Platform,Telecom,North America,USA,Andres Rojas,Analytics Platform,Inbound Web,Lost,Closed,2025-10-09,2026-02-06,18000,0
+BO-1164,Vertex Systems,Vertex Systems - Data Integration,Logistics,North America,Canada,Emily Carter,Data Integration,Referral,Won,Closed,2025-10-10,2026-02-02,29000,100
+BO-1165,Pacific Logistics,Pacific Logistics - Cloud Services,Logistics,LATAM,Colombia,Andres Rojas,Cloud Services,Inbound Web,Lost,Closed,2025-10-14,2026-01-27,18000,0
+BO-1166,Vertex Pharma,Vertex Pharma - Analytics Platform,Financial Services,LATAM,Chile,Daniel Silva,Analytics Platform,Partner,Lost,Closed,2025-10-16,2025-12-18,45000,0
+BO-1167,Andes Foods,Andes Foods - Cloud Services,Retail,North America,USA,Emily Carter,Cloud Services,Inbound Web,Won,Closed,2025-10-18,2025-12-20,79000,100
+BO-1168,Orion Health,Orion Health - Support & Training,Healthcare,North America,Canada,Emily Carter,Support & Training,Partner,Lost,Closed,2025-10-19,2025-12-22,11000,0
+BO-1169,Delta Retail,Delta Retail - Cloud Services,Manufacturing,LATAM,Argentina,Laura Gomez,Cloud Services,Event,Won,Closed,2025-10-20,2026-03-06,146500,100
+BO-1170,Orion Group,Orion Group - Data Integration,Energy,North America,USA,Sofia Martins,Data Integration,Referral,Won,Closed,2025-10-21,2026-02-18,27000,100
+BO-1171,Orion Health,Orion Health - Cloud Services,Financial Services,North America,USA,Lucas Pereira,Cloud Services,Partner,Won,Closed,2025-10-21,2026-03-03,19000,100
+BO-1172,Summit Telecom,Summit Telecom - Cloud Services,Financial Services,APAC,Australia,Andres Rojas,Cloud Services,Inbound Web,Lost,Closed,2025-10-21,2025-11-23,21500,0
+BO-1173,Delta Pharma,Delta Pharma - Consulting,Telecom,Europe,Germany,Sofia Martins,Consulting,Inbound Web,Lost,Closed,2025-10-22,2026-02-02,12000,0
+BO-1174,Delta Motors,Delta Motors - Consulting,Manufacturing,APAC,Australia,James Walker,Consulting,Partner,Lost,Closed,2025-10-22,2025-12-12,18000,0
+BO-1175,Cobalt Bank,Cobalt Bank - Data Integration,Healthcare,North America,Canada,Emily Carter,Data Integration,Event,Lost,Closed,2025-10-25,2025-12-12,98000,0
+BO-1176,Nova Labs,Nova Labs - Support & Training,Retail,North America,Canada,Emily Carter,Support & Training,Event,Won,Closed,2025-10-27,2026-03-12,10000,100
+BO-1177,Cobalt Bank,Cobalt Bank - Analytics Platform,Telecom,LATAM,Brazil,Daniel Silva,Analytics Platform,Inbound Web,Open,Active,2025-10-27,2027-03-23,104500,10
+BO-1178,Harbor Telecom,Harbor Telecom - Data Integration,Retail,North America,Canada,Emily Carter,Data Integration,Event,Won,Closed,2025-10-27,2026-03-14,18000,100
+BO-1179,Terra Telecom,Terra Telecom - Analytics Platform,Financial Services,Europe,Germany,Laura Gomez,Analytics Platform,Outbound,Lost,Closed,2025-10-30,2026-02-24,77000,0
+BO-1180,Lumen Motors,Lumen Motors - Cloud Services,Logistics,APAC,Singapore,Laura Gomez,Cloud Services,Outbound,Won,Closed,2025-10-31,2026-03-06,24500,100
+BO-1181,Silver Bank,Silver Bank - Cloud Services,Logistics,LATAM,Argentina,Laura Gomez,Cloud Services,Referral,Won,Closed,2025-11-03,2026-03-10,32500,100
+BO-1182,Delta Systems,Delta Systems - Support & Training,Healthcare,LATAM,Argentina,Laura Gomez,Support & Training,Referral,Won,Closed,2025-11-04,2025-12-19,12500,100
+BO-1183,Silver Group,Silver Group - Data Integration,Telecom,Europe,Spain,Lucas Pereira,Data Integration,Inbound Web,Lost,Closed,2025-11-09,2025-12-26,42500,0
+BO-1184,Delta Logistics,Delta Logistics - Analytics Platform,Financial Services,Europe,UK,Lucas Pereira,Analytics Platform,Inbound Web,Lost,Closed,2025-11-14,2026-03-05,400000,0
+BO-1185,Quantum Group,Quantum Group - Cloud Services,Energy,LATAM,Mexico,Daniel Silva,Cloud Services,Inbound Web,Lost,Closed,2025-11-15,2026-04-06,99500,0
+BO-1186,Vertex Systems,Vertex Systems - Consulting,Energy,LATAM,Brazil,Andres Rojas,Consulting,Event,Lost,Closed,2025-11-17,2026-04-08,58500,0
+BO-1187,Orion Bank,Orion Bank - Analytics Platform,Telecom,North America,USA,Valentina Ruiz,Analytics Platform,Inbound Web,Won,Closed,2025-11-17,2026-01-07,40500,100
+BO-1188,Lumen Health,Lumen Health - Cloud Services,Logistics,North America,USA,Emily Carter,Cloud Services,Inbound Web,Won,Closed,2025-11-19,2026-01-09,65500,100
+BO-1189,Silver Group,Silver Group - Consulting,Retail,Europe,Germany,Sofia Martins,Consulting,Inbound Web,Won,Closed,2025-11-22,2026-04-06,17500,100
+BO-1190,Lumen Foods,Lumen Foods - Cloud Services,Logistics,North America,Canada,Emily Carter,Cloud Services,Inbound Web,Won,Closed,2025-11-23,2026-02-02,42000,100
+BO-1191,Vertex Motors,Vertex Motors - Data Integration,Energy,North America,Canada,Valentina Ruiz,Data Integration,Partner,Lost,Closed,2025-11-24,2026-02-04,71500,0
+BO-1192,Silver Bank,Silver Bank - Data Integration,Telecom,LATAM,Argentina,Andres Rojas,Data Integration,Referral,Lost,Closed,2025-11-27,2025-12-30,31000,0
+BO-1193,Delta Retail,Delta Retail - Analytics Platform,Logistics,North America,Canada,Emily Carter,Analytics Platform,Outbound,Lost,Closed,2025-11-29,2026-04-25,32000,0
+BO-1194,Delta Motors,Delta Motors - Cloud Services,Logistics,LATAM,Mexico,Daniel Silva,Cloud Services,Inbound Web,Lost,Closed,2025-12-01,2026-02-21,27500,0
+BO-1195,Atlas Systems,Atlas Systems - Data Integration,Energy,North America,Canada,Valentina Ruiz,Data Integration,Outbound,Won,Closed,2025-12-02,2026-01-19,64500,100
+BO-1196,Quantum Group,Quantum Group - Cloud Services,Logistics,LATAM,Chile,Andres Rojas,Cloud Services,Partner,Lost,Closed,2025-12-03,2026-04-11,298000,0
+BO-1197,Quantum Group,Quantum Group - Data Integration,Financial Services,North America,Canada,Emily Carter,Data Integration,Event,Lost,Closed,2025-12-04,2026-02-02,110500,0
+BO-1198,Lumen Retail,Lumen Retail - Cloud Services,Logistics,Europe,Portugal,Sofia Martins,Cloud Services,Outbound,Won,Closed,2025-12-13,2026-03-15,35000,100
+BO-1199,Pacific Systems,Pacific Systems - Analytics Platform,Healthcare,Europe,Spain,Lucas Pereira,Analytics Platform,Referral,Lost,Closed,2025-12-14,2026-03-15,35500,0
+BO-1200,Blue Health,Blue Health - Data Integration,Healthcare,LATAM,Brazil,Daniel Silva,Data Integration,Partner,Lost,Closed,2025-12-15,2026-01-21,31000,0
+BO-1201,Summit Telecom,Summit Telecom - Analytics Platform,Healthcare,LATAM,Argentina,Laura Gomez,Analytics Platform,Outbound,Won,Closed,2025-12-15,2026-03-28,45000,100
+BO-1202,Lumen Motors,Lumen Motors - Consulting,Financial Services,North America,USA,Emily Carter,Consulting,Inbound Web,Lost,Closed,2025-12-16,2026-03-21,10500,0
+BO-1203,Delta Labs,Delta Labs - Consulting,Financial Services,LATAM,Colombia,Daniel Silva,Consulting,Outbound,Lost,Closed,2025-12-18,2026-03-26,11000,0
+BO-1204,Cobalt Bank,Cobalt Bank - Analytics Platform,Retail,North America,USA,Lucas Pereira,Analytics Platform,Inbound Web,Won,Closed,2025-12-24,2026-05-20,33500,100
+BO-1205,Lumen Motors,Lumen Motors - Analytics Platform,Manufacturing,North America,Canada,Emily Carter,Analytics Platform,Outbound,Won,Closed,2025-12-24,2026-03-13,54500,100
+BO-1206,Quantum Pharma,Quantum Pharma - Support & Training,Healthcare,LATAM,Mexico,Laura Gomez,Support & Training,Partner,Lost,Closed,2025-12-24,2026-03-13,12500,0
+BO-1207,Nova Pharma,Nova Pharma - Cloud Services,Logistics,Europe,Spain,Sofia Martins,Cloud Services,Outbound,Won,Closed,2025-12-26,2026-05-09,20000,100
+BO-1208,Harbor Telecom,Harbor Telecom - Consulting,Telecom,North America,USA,Valentina Ruiz,Consulting,Inbound Web,Lost,Closed,2025-12-28,2026-05-01,17000,0
+BO-1209,Summit Retail,Summit Retail - Cloud Services,Energy,Europe,Germany,Andres Rojas,Cloud Services,Referral,Lost,Closed,2025-12-29,2026-02-19,71000,0
+BO-1210,Harbor Telecom,Harbor Telecom - Analytics Platform,Financial Services,North America,USA,Emily Carter,Analytics Platform,Referral,Won,Closed,2025-12-30,2026-04-14,114000,100
+BO-1211,Summit Retail,Summit Retail - Cloud Services,Healthcare,North America,Canada,Valentina Ruiz,Cloud Services,Event,Won,Closed,2025-12-31,2026-02-06,32500,100
+BO-1212,Quantum Logistics,Quantum Logistics - Consulting,Telecom,Europe,Spain,Lucas Pereira,Consulting,Partner,Won,Closed,2025-12-31,2026-03-25,34500,100
+BO-1213,Silver Retail,Silver Retail - Support & Training,Logistics,North America,USA,Valentina Ruiz,Support & Training,Referral,Lost,Closed,2025-12-31,2026-05-27,16000,0
+BO-1214,Pacific Logistics,Pacific Logistics - Consulting,Telecom,North America,USA,Emily Carter,Consulting,Partner,Won,Closed,2026-01-01,2026-02-13,23500,100
+BO-1215,Cobalt Bank,Cobalt Bank - Analytics Platform,Healthcare,Europe,Spain,Lucas Pereira,Analytics Platform,Event,Lost,Closed,2026-01-04,2026-03-07,43000,0
+BO-1216,Harbor Telecom,Harbor Telecom - Consulting,Telecom,APAC,Singapore,James Walker,Consulting,Partner,Lost,Closed,2026-01-04,2026-02-22,21500,0
+BO-1217,Blue Group,Blue Group - Cloud Services,Energy,LATAM,Brazil,Daniel Silva,Cloud Services,Partner,Won,Closed,2026-01-05,2026-04-02,76500,100
+BO-1218,Atlas Systems,Atlas Systems - Consulting,Financial Services,LATAM,Chile,Laura Gomez,Consulting,Outbound,Lost,Closed,2026-01-05,2026-04-15,36500,0
+BO-1219,Nova Systems,Nova Systems - Cloud Services,Manufacturing,APAC,Australia,Valentina Ruiz,Cloud Services,Inbound Web,Won,Closed,2026-01-06,2026-04-01,34500,100
+BO-1220,Vertex Labs,Vertex Labs - Analytics Platform,Telecom,Europe,Portugal,Sofia Martins,Analytics Platform,Referral,Won,Closed,2026-01-06,2026-04-03,55500,100
+BO-1221,Pacific Energy,Pacific Energy - Cloud Services,Telecom,Europe,Portugal,Emily Carter,Cloud Services,Partner,Lost,Closed,2026-01-07,2026-05-15,36500,0
+BO-1222,Orion Group,Orion Group - Data Integration,Retail,LATAM,Colombia,Andres Rojas,Data Integration,Event,Lost,Closed,2026-01-08,2026-04-12,35000,0
+BO-1223,Delta Motors,Delta Motors - Data Integration,Financial Services,North America,USA,Valentina Ruiz,Data Integration,Inbound Web,Lost,Closed,2026-01-12,2026-03-31,79500,0
+BO-1224,Orion Systems,Orion Systems - Analytics Platform,Telecom,North America,USA,Emily Carter,Analytics Platform,Partner,Won,Closed,2026-01-13,2026-04-25,142000,100
+BO-1225,Nova Systems,Nova Systems - Support & Training,Logistics,LATAM,Brazil,Andres Rojas,Support & Training,Partner,Lost,Closed,2026-01-13,2026-02-23,19000,0
+BO-1226,Quantum Pharma,Quantum Pharma - Analytics Platform,Financial Services,North America,Canada,Valentina Ruiz,Analytics Platform,Inbound Web,Lost,Closed,2026-01-13,2026-04-16,54500,0
+BO-1227,Pacific Logistics,Pacific Logistics - Analytics Platform,Financial Services,LATAM,Chile,Valentina Ruiz,Analytics Platform,Partner,Lost,Closed,2026-01-14,2026-05-09,29000,0
+BO-1228,Cobalt Bank,Cobalt Bank - Cloud Services,Financial Services,North America,Canada,Valentina Ruiz,Cloud Services,Inbound Web,Lost,Closed,2026-01-15,2026-02-22,37000,0
+BO-1229,Nova Group,Nova Group - Analytics Platform,Retail,LATAM,Mexico,Andres Rojas,Analytics Platform,Inbound Web,Lost,Closed,2026-01-20,2026-03-11,42500,0
+BO-1230,Lumen Retail,Lumen Retail - Analytics Platform,Telecom,LATAM,Chile,Emily Carter,Analytics Platform,Inbound Web,Won,Closed,2026-01-21,2026-04-18,45500,100
+BO-1231,Orion Health,Orion Health - Analytics Platform,Energy,LATAM,Mexico,Laura Gomez,Analytics Platform,Inbound Web,Lost,Closed,2026-01-23,2026-04-18,102000,0
+BO-1232,Pacific Energy,Pacific Energy - Cloud Services,Financial Services,Europe,Germany,Sofia Martins,Cloud Services,Event,Lost,Closed,2026-01-23,2026-03-10,24500,0
+BO-1233,Lumen Foods,Lumen Foods - Consulting,Logistics,Europe,Portugal,Emily Carter,Consulting,Inbound Web,Lost,Closed,2026-01-24,2026-06-01,17000,0
+BO-1234,Delta Foods,Delta Foods - Analytics Platform,Telecom,LATAM,Brazil,Andres Rojas,Analytics Platform,Event,Won,Closed,2026-01-25,2026-03-17,146000,100
+BO-1235,Orion Bank,Orion Bank - Support & Training,Energy,North America,Canada,Sofia Martins,Support & Training,Inbound Web,Lost,Closed,2026-01-25,2026-02-25,14500,0
+BO-1236,Silver Retail,Silver Retail - Data Integration,Financial Services,Europe,Spain,Sofia Martins,Data Integration,Inbound Web,Lost,Closed,2026-01-29,2026-05-19,15500,0
+BO-1237,Terra Telecom,Terra Telecom - Analytics Platform,Logistics,LATAM,Mexico,Daniel Silva,Analytics Platform,Inbound Web,Lost,Closed,2026-01-31,2026-05-13,34500,0
+BO-1238,Vertex Pharma,Vertex Pharma - Analytics Platform,Logistics,LATAM,Mexico,Laura Gomez,Analytics Platform,Referral,Lost,Closed,2026-01-31,2026-06-10,67000,0
+BO-1239,Pacific Energy,Pacific Energy - Consulting,Financial Services,Europe,Spain,Sofia Martins,Consulting,Referral,Lost,Closed,2026-02-01,2026-04-24,17000,0
+BO-1240,Cobalt Logistics,Cobalt Logistics - Cloud Services,Manufacturing,LATAM,Mexico,Daniel Silva,Cloud Services,Outbound,Lost,Closed,2026-02-02,2026-05-05,14000,0
+BO-1241,Lumen Motors,Lumen Motors - Data Integration,Energy,North America,USA,Valentina Ruiz,Data Integration,Inbound Web,Lost,Closed,2026-02-02,2026-04-16,57000,0
+BO-1242,Lumen Foods,Lumen Foods - Analytics Platform,Financial Services,LATAM,Brazil,Valentina Ruiz,Analytics Platform,Inbound Web,Lost,Closed,2026-02-03,2026-03-20,38000,0
+BO-1243,Summit Retail,Summit Retail - Cloud Services,Financial Services,LATAM,Chile,Laura Gomez,Cloud Services,Inbound Web,Lost,Closed,2026-02-03,2026-03-23,32000,0
+BO-1244,Vertex Systems,Vertex Systems - Consulting,Telecom,APAC,Australia,James Walker,Consulting,Partner,Won,Closed,2026-02-06,2026-04-21,40000,100
+BO-1245,Blue Telecom,Blue Telecom - Cloud Services,Healthcare,APAC,Australia,Lucas Pereira,Cloud Services,Partner,Lost,Closed,2026-02-09,2026-04-06,20000,0
+BO-1246,Orion Systems,Orion Systems - Consulting,Logistics,North America,USA,Emily Carter,Consulting,Partner,Lost,Closed,2026-02-09,2026-04-26,11500,0
+BO-1247,Nova Labs,Nova Labs - Data Integration,Manufacturing,LATAM,Chile,James Walker,Data Integration,Partner,Lost,Closed,2026-02-10,2026-05-19,34000,0
+BO-1248,Vertex Pharma,Vertex Pharma - Cloud Services,Retail,LATAM,Mexico,Andres Rojas,Cloud Services,Event,Lost,Closed,2026-02-10,2026-03-17,44000,0
+BO-1249,Delta Health,Delta Health - Cloud Services,Manufacturing,Europe,UK,Daniel Silva,Cloud Services,Inbound Web,Lost,Closed,2026-02-11,2026-05-27,33000,0
+BO-1250,Andes Foods,Andes Foods - Analytics Platform,Retail,North America,USA,Emily Carter,Analytics Platform,Referral,Won,Closed,2026-02-12,2026-04-06,39000,100
+BO-1251,Summit Systems,Summit Systems - Data Integration,Financial Services,Europe,Spain,Sofia Martins,Data Integration,Outbound,Lost,Closed,2026-02-14,2026-03-13,33000,0
+BO-1252,Quantum Logistics,Quantum Logistics - Support & Training,Retail,LATAM,Argentina,Laura Gomez,Support & Training,Outbound,Won,Closed,2026-02-15,2026-06-29,9000,100
+BO-1253,Pacific Logistics,Pacific Logistics - Cloud Services,Healthcare,North America,USA,Emily Carter,Cloud Services,Partner,Won,Closed,2026-02-16,2026-06-07,13000,100
+BO-1254,Quantum Pharma,Quantum Pharma - Data Integration,Healthcare,North America,Canada,Emily Carter,Data Integration,Partner,Won,Closed,2026-02-16,2026-06-07,38500,100
+BO-1255,Silver Health,Silver Health - Cloud Services,Financial Services,North America,Canada,Valentina Ruiz,Cloud Services,Outbound,Won,Closed,2026-02-17,2026-05-13,66500,100
+BO-1256,Delta Systems,Delta Systems - Analytics Platform,Logistics,North America,USA,Valentina Ruiz,Analytics Platform,Referral,Won,Closed,2026-02-19,2026-07-12,128500,100
+BO-1257,Delta Pharma,Delta Pharma - Analytics Platform,Retail,LATAM,Mexico,Laura Gomez,Analytics Platform,Referral,Lost,Closed,2026-02-21,2026-04-05,93000,0
+BO-1258,Silver Health,Silver Health - Data Integration,Telecom,North America,USA,Laura Gomez,Data Integration,Outbound,Lost,Closed,2026-02-21,2026-04-13,83000,0
+BO-1259,Pacific Systems,Pacific Systems - Cloud Services,Energy,North America,USA,Valentina Ruiz,Cloud Services,Referral,Lost,Closed,2026-02-22,2026-07-12,27500,0
+BO-1260,Terra Systems,Terra Systems - Cloud Services,Energy,North America,USA,Valentina Ruiz,Cloud Services,Inbound Web,Won,Closed,2026-02-22,2026-04-23,18500,100
+BO-1261,Quantum Telecom,Quantum Telecom - Consulting,Logistics,North America,USA,Emily Carter,Consulting,Event,Lost,Closed,2026-02-23,2026-04-08,24500,0
+BO-1262,Summit Telecom,Summit Telecom - Analytics Platform,Energy,LATAM,Argentina,Laura Gomez,Analytics Platform,Referral,Won,Closed,2026-02-24,2026-07-02,32500,100
+BO-1263,Delta Pharma,Delta Pharma - Cloud Services,Logistics,North America,Canada,Valentina Ruiz,Cloud Services,Referral,Won,Closed,2026-02-24,2026-05-05,59000,100
+BO-1264,Delta Foods,Delta Foods - Cloud Services,Healthcare,LATAM,Argentina,James Walker,Cloud Services,Outbound,Won,Closed,2026-02-25,2026-04-27,25000,100
+BO-1265,Nova Systems,Nova Systems - Cloud Services,Healthcare,North America,Canada,Emily Carter,Cloud Services,Inbound Web,Won,Closed,2026-02-26,2026-05-20,150500,100
+BO-1266,Delta Labs,Delta Labs - Analytics Platform,Energy,APAC,Australia,Daniel Silva,Analytics Platform,Inbound Web,Won,Closed,2026-02-28,2026-06-11,67000,100
+BO-1267,Orion Systems,Orion Systems - Cloud Services,Manufacturing,North America,USA,Valentina Ruiz,Cloud Services,Partner,Won,Closed,2026-03-02,2026-05-06,105500,100
+BO-1268,Cobalt Bank,Cobalt Bank - Analytics Platform,Logistics,LATAM,Argentina,Andres Rojas,Analytics Platform,Inbound Web,Lost,Closed,2026-03-02,2026-05-28,72000,0
+BO-1269,Lumen Retail,Lumen Retail - Analytics Platform,Telecom,North America,Canada,Emily Carter,Analytics Platform,Inbound Web,Lost,Closed,2026-03-04,2026-04-24,55500,0
+BO-1270,Pacific Labs,Pacific Labs - Analytics Platform,Logistics,North America,Canada,Andres Rojas,Analytics Platform,Inbound Web,Lost,Closed,2026-03-04,2026-07-02,163500,0
+BO-1271,Pacific Energy,Pacific Energy - Cloud Services,Retail,North America,USA,Lucas Pereira,Cloud Services,Event,Won,Closed,2026-03-04,2026-04-01,42000,100
+BO-1272,Silver Health,Silver Health - Consulting,Financial Services,Europe,Germany,Sofia Martins,Consulting,Partner,Won,Closed,2026-03-05,2026-05-16,25000,100
+BO-1273,Atlas Systems,Atlas Systems - Consulting,Energy,LATAM,Mexico,Laura Gomez,Consulting,Referral,Lost,Closed,2026-03-05,2026-07-30,10000,0
+BO-1274,Orion Logistics,Orion Logistics - Analytics Platform,Manufacturing,LATAM,Mexico,Daniel Silva,Analytics Platform,Outbound,Won,Closed,2026-03-06,2026-07-29,39000,100
+BO-1275,Cobalt Bank,Cobalt Bank - Data Integration,Healthcare,LATAM,Colombia,Daniel Silva,Data Integration,Referral,Lost,Closed,2026-03-06,2026-05-10,30500,0
+BO-1276,Harbor Telecom,Harbor Telecom - Analytics Platform,Healthcare,Europe,Spain,Sofia Martins,Analytics Platform,Inbound Web,Won,Closed,2026-03-08,2026-06-13,79000,100
+BO-1277,Summit Telecom,Summit Telecom - Data Integration,Telecom,North America,USA,Valentina Ruiz,Data Integration,Inbound Web,Lost,Closed,2026-03-09,2026-06-20,42000,0
+BO-1278,Cobalt Group,Cobalt Group - Consulting,Retail,LATAM,Colombia,Daniel Silva,Consulting,Outbound,Lost,Closed,2026-03-09,2026-04-19,14000,0
+BO-1279,Quantum Telecom,Quantum Telecom - Cloud Services,Manufacturing,North America,Canada,Emily Carter,Cloud Services,Partner,Lost,Closed,2026-03-11,2026-04-20,72000,0
+BO-1280,Terra Telecom,Terra Telecom - Analytics Platform,Energy,LATAM,Colombia,Andres Rojas,Analytics Platform,Partner,Won,Closed,2026-03-13,2026-05-23,44500,100
+BO-1281,Terra Systems,Terra Systems - Cloud Services,Energy,LATAM,Brazil,Laura Gomez,Cloud Services,Referral,Won,Closed,2026-03-15,2026-08-04,47500,100
+BO-1282,Delta Motors,Delta Motors - Cloud Services,Energy,LATAM,Chile,Laura Gomez,Cloud Services,Referral,Lost,Closed,2026-03-16,2026-04-15,70500,0
+BO-1283,Quantum Telecom,Quantum Telecom - Data Integration,Logistics,Europe,Spain,Sofia Martins,Data Integration,Referral,Lost,Closed,2026-03-17,2026-05-10,26500,0
+BO-1284,Iron Foods,Iron Foods - Consulting,Telecom,LATAM,Mexico,Daniel Silva,Consulting,Inbound Web,Lost,Closed,2026-03-18,2026-06-13,17000,0
+BO-1285,Summit Retail,Summit Retail - Data Integration,Telecom,APAC,Australia,James Walker,Data Integration,Inbound Web,Lost,Closed,2026-03-18,2026-08-02,59000,0
+BO-1286,Lumen Telecom,Lumen Telecom - Support & Training,Energy,LATAM,Chile,Andres Rojas,Support & Training,Referral,Lost,Closed,2026-03-20,2026-06-24,22500,0
+BO-1287,Silver Group,Silver Group - Analytics Platform,Manufacturing,Europe,Spain,Sofia Martins,Analytics Platform,Outbound,Lost,Closed,2026-03-23,2026-08-06,25500,0
+BO-1288,Atlas Systems,Atlas Systems - Analytics Platform,Energy,LATAM,Brazil,Andres Rojas,Analytics Platform,Referral,Lost,Closed,2026-03-23,2026-07-09,52000,0
+BO-1289,Blue Pharma,Blue Pharma - Support & Training,Logistics,LATAM,Mexico,Daniel Silva,Support & Training,Referral,Lost,Closed,2026-03-24,2026-05-13,18500,0
+BO-1290,Orion Bank,Orion Bank - Cloud Services,Financial Services,LATAM,Chile,Daniel Silva,Cloud Services,Event,Lost,Closed,2026-03-24,2026-04-27,36500,0
+BO-1291,Silver Group,Silver Group - Data Integration,Healthcare,North America,USA,Emily Carter,Data Integration,Referral,Won,Closed,2026-03-24,2026-05-28,63500,100
+BO-1292,Pacific Systems,Pacific Systems - Cloud Services,Manufacturing,LATAM,Chile,Andres Rojas,Cloud Services,Outbound,Lost,Closed,2026-03-27,2026-06-10,20000,0
+BO-1293,Silver Bank,Silver Bank - Analytics Platform,Manufacturing,LATAM,Chile,Laura Gomez,Analytics Platform,Outbound,Lost,Closed,2026-03-29,2026-06-12,65500,0
+BO-1294,Orion Logistics,Orion Logistics - Consulting,Telecom,LATAM,Mexico,Andres Rojas,Consulting,Partner,Won,Closed,2026-03-29,2026-06-20,19500,100
+BO-1295,Orion Group,Orion Group - Consulting,Manufacturing,Europe,Germany,Lucas Pereira,Consulting,Referral,Won,Closed,2026-04-01,2026-07-25,29500,100
+BO-1296,Silver Group,Silver Group - Analytics Platform,Logistics,LATAM,Argentina,Laura Gomez,Analytics Platform,Referral,Lost,Closed,2026-04-01,2026-05-28,40500,0
+BO-1297,Orion Labs,Orion Labs - Data Integration,Retail,APAC,Japan,Lucas Pereira,Data Integration,Referral,Lost,Closed,2026-04-02,2026-05-05,45500,0
+BO-1298,Delta Health,Delta Health - Analytics Platform,Energy,LATAM,Argentina,Laura Gomez,Analytics Platform,Partner,Lost,Closed,2026-04-02,2026-06-28,45000,0
+BO-1299,Pacific Logistics,Pacific Logistics - Data Integration,Energy,LATAM,Brazil,Laura Gomez,Data Integration,Inbound Web,Won,Closed,2026-04-02,2026-05-06,40500,100
+BO-1300,Vertex Pharma,Vertex Pharma - Cloud Services,Manufacturing,LATAM,Mexico,Laura Gomez,Cloud Services,Partner,Negotiation,Active,2026-04-03,2027-01-25,35000,70
+BO-1301,Silver Group,Silver Group - Consulting,Financial Services,North America,Canada,Emily Carter,Consulting,Inbound Web,Lost,Closed,2026-04-04,2026-05-10,10000,0
+BO-1302,Andes Foods,Andes Foods - Cloud Services,Logistics,LATAM,Mexico,Daniel Silva,Cloud Services,Referral,Won,Closed,2026-04-05,2026-06-22,51000,100
+BO-1303,Orion Bank,Orion Bank - Cloud Services,Logistics,LATAM,Argentina,Laura Gomez,Cloud Services,Referral,Open,Active,2026-04-07,2027-02-06,114000,20
+BO-1304,Lumen Motors,Lumen Motors - Analytics Platform,Logistics,North America,Canada,Valentina Ruiz,Analytics Platform,Outbound,Lost,Closed,2026-04-08,2026-08-30,40500,0
+BO-1305,Lumen Telecom,Lumen Telecom - Data Integration,Manufacturing,LATAM,Colombia,Laura Gomez,Data Integration,Partner,Won,Closed,2026-04-08,2026-08-20,84500,100
+BO-1306,Nova Foods,Nova Foods - Consulting,Logistics,Europe,UK,Lucas Pereira,Consulting,Referral,Lost,Closed,2026-04-09,2026-06-12,19500,0
+BO-1307,Orion Logistics,Orion Logistics - Consulting,Healthcare,LATAM,Brazil,Laura Gomez,Consulting,Outbound,Won,Closed,2026-04-11,2026-08-24,10000,100
+BO-1308,Quantum Pharma,Quantum Pharma - Data Integration,Manufacturing,North America,Canada,Emily Carter,Data Integration,Event,Lost,Closed,2026-04-11,2026-05-22,36500,0
+BO-1309,Silver Health,Silver Health - Data Integration,Telecom,LATAM,Mexico,Daniel Silva,Data Integration,Outbound,Lost,Closed,2026-04-12,2026-09-06,29000,0
+BO-1310,Iron Foods,Iron Foods - Cloud Services,Financial Services,LATAM,Colombia,Emily Carter,Cloud Services,Referral,Lost,Closed,2026-04-13,2026-09-02,55000,0
+BO-1311,Delta Logistics,Delta Logistics - Consulting,Telecom,North America,Canada,Valentina Ruiz,Consulting,Inbound Web,Lost,Closed,2026-04-13,2026-09-01,14000,0
+BO-1312,Iron Bank,Iron Bank - Cloud Services,Telecom,LATAM,Chile,Daniel Silva,Cloud Services,Inbound Web,Lost,Closed,2026-04-15,2026-07-20,167500,0
+BO-1313,Delta Foods,Delta Foods - Cloud Services,Financial Services,APAC,Australia,Lucas Pereira,Cloud Services,Inbound Web,Lost,Closed,2026-04-16,2026-05-21,36500,0
+BO-1314,Terra Telecom,Terra Telecom - Cloud Services,Energy,North America,USA,Valentina Ruiz,Cloud Services,Event,Lost,Closed,2026-04-16,2026-06-01,80000,0
+BO-1315,Lumen Retail,Lumen Retail - Cloud Services,Retail,LATAM,Colombia,Andres Rojas,Cloud Services,Inbound Web,Won,Closed,2026-04-19,2026-07-23,57000,100
+BO-1316,Atlas Systems,Atlas Systems - Analytics Platform,Retail,Europe,Portugal,Sofia Martins,Analytics Platform,Event,Lost,Closed,2026-04-20,2026-06-02,110000,0
+BO-1317,Blue Group,Blue Group - Cloud Services,Financial Services,Europe,UK,Sofia Martins,Cloud Services,Referral,Negotiation,Active,2026-04-21,2027-03-20,87500,75
+BO-1318,Harbor Telecom,Harbor Telecom - Consulting,Financial Services,APAC,Japan,James Walker,Consulting,Event,Open,Active,2026-04-21,2027-03-16,14000,20
+BO-1319,Orion Group,Orion Group - Support & Training,Telecom,APAC,Singapore,James Walker,Support & Training,Referral,Open,Active,2026-04-21,2027-02-17,10500,30
+BO-1320,Pacific Energy,Pacific Energy - Data Integration,Financial Services,North America,Canada,Emily Carter,Data Integration,Inbound Web,Lost,Closed,2026-04-21,2026-06-04,52500,0
+BO-1321,Summit Systems,Summit Systems - Data Integration,Retail,APAC,Australia,Sofia Martins,Data Integration,Partner,Won,Closed,2026-04-22,2026-08-18,62000,100
+BO-1322,Orion Group,Orion Group - Analytics Platform,Energy,North America,Canada,Valentina Ruiz,Analytics Platform,Outbound,Lost,Closed,2026-04-25,2026-06-15,71000,0
+BO-1323,Harbor Telecom,Harbor Telecom - Cloud Services,Healthcare,North America,USA,Emily Carter,Cloud Services,Referral,Won,Closed,2026-04-30,2026-05-29,81000,100
+BO-1324,Iron Group,Iron Group - Data Integration,Logistics,North America,Canada,James Walker,Data Integration,Event,Won,Closed,2026-05-03,2026-08-09,21000,100
+BO-1325,Lumen Motors,Lumen Motors - Data Integration,Logistics,LATAM,Brazil,Andres Rojas,Data Integration,Outbound,Negotiation,Active,2026-05-03,2027-01-22,31000,75
+BO-1326,Iron Group,Iron Group - Data Integration,Energy,North America,Canada,Valentina Ruiz,Data Integration,Inbound Web,Won,Closed,2026-05-04,2026-07-25,22500,100
+BO-1327,Nova Systems,Nova Systems - Data Integration,Logistics,Europe,Portugal,Emily Carter,Data Integration,Outbound,Negotiation,Active,2026-05-04,2027-01-03,14500,75
+BO-1328,Vertex Pharma,Vertex Pharma - Consulting,Energy,Europe,Portugal,Lucas Pereira,Consulting,Inbound Web,Won,Closed,2026-05-05,2026-09-02,11000,100
+BO-1329,Orion Systems,Orion Systems - Analytics Platform,Financial Services,Europe,Spain,Daniel Silva,Analytics Platform,Partner,Lost,Closed,2026-05-06,2026-07-10,171500,0
+BO-1330,Silver Group,Silver Group - Data Integration,Healthcare,LATAM,Mexico,Emily Carter,Data Integration,Referral,Won,Closed,2026-05-07,2026-09-30,28000,100
+BO-1331,Cobalt Group,Cobalt Group - Data Integration,Energy,LATAM,Brazil,Andres Rojas,Data Integration,Referral,Negotiation,Active,2026-05-07,2027-02-06,48000,75
+BO-1332,Silver Retail,Silver Retail - Consulting,Telecom,LATAM,Colombia,Lucas Pereira,Consulting,Inbound Web,Lost,Closed,2026-05-07,2026-09-24,12000,0
+BO-1333,Lumen Foods,Lumen Foods - Cloud Services,Retail,LATAM,Argentina,Laura Gomez,Cloud Services,Outbound,Lost,Closed,2026-05-09,2026-08-23,12500,0
+BO-1334,Pacific Systems,Pacific Systems - Consulting,Healthcare,Europe,Germany,Sofia Martins,Consulting,Referral,Negotiation,Active,2026-05-09,2027-02-02,42000,75
+BO-1335,Terra Systems,Terra Systems - Analytics Platform,Energy,LATAM,Mexico,Emily Carter,Analytics Platform,Event,Lost,Closed,2026-05-11,2026-07-28,310000,0
+BO-1336,Quantum Group,Quantum Group - Analytics Platform,Manufacturing,APAC,Australia,James Walker,Analytics Platform,Outbound,Lost,Closed,2026-05-12,2026-08-05,84000,0
+BO-1337,Summit Foods,Summit Foods - Cloud Services,Energy,LATAM,Colombia,Laura Gomez,Cloud Services,Inbound Web,Won,Closed,2026-05-12,2026-07-15,57000,100
+BO-1338,Orion Logistics,Orion Logistics - Support & Training,Manufacturing,Europe,Spain,Lucas Pereira,Support & Training,Partner,Lost,Closed,2026-05-13,2026-07-28,4500,0
+BO-1339,Terra Systems,Terra Systems - Analytics Platform,Retail,LATAM,Mexico,Andres Rojas,Analytics Platform,Outbound,Open,Active,2026-05-15,2027-01-31,68500,40
+BO-1340,Delta Retail,Delta Retail - Analytics Platform,Retail,Europe,Germany,Sofia Martins,Analytics Platform,Referral,Lost,Closed,2026-05-16,2026-08-24,76000,0
+BO-1341,Pacific Energy,Pacific Energy - Data Integration,Telecom,LATAM,Argentina,Andres Rojas,Data Integration,Partner,Lost,Closed,2026-05-16,2026-07-15,30000,0
+BO-1342,Nova Systems,Nova Systems - Cloud Services,Telecom,North America,USA,Emily Carter,Cloud Services,Inbound Web,Lost,Closed,2026-05-17,2026-06-24,24500,0
+BO-1343,Quantum Logistics,Quantum Logistics - Analytics Platform,Retail,North America,Canada,Valentina Ruiz,Analytics Platform,Event,Won,Closed,2026-05-20,2026-08-24,48500,100
+BO-1344,Harbor Foods,Harbor Foods - Cloud Services,Logistics,LATAM,Mexico,Emily Carter,Cloud Services,Outbound,Open,Active,2026-05-21,2027-01-18,76500,30
+BO-1345,Iron Group,Iron Group - Data Integration,Financial Services,LATAM,Chile,Andres Rojas,Data Integration,Partner,Won,Closed,2026-05-21,2026-07-29,51500,100
+BO-1346,Blue Telecom,Blue Telecom - Cloud Services,Telecom,LATAM,Argentina,Daniel Silva,Cloud Services,Outbound,Open,Active,2026-05-22,2027-01-04,73500,30
+BO-1347,Atlas Systems,Atlas Systems - Cloud Services,Logistics,LATAM,Argentina,Andres Rojas,Cloud Services,Inbound Web,Negotiation,Active,2026-05-25,2027-01-28,73500,70
+BO-1348,Blue Retail,Blue Retail - Analytics Platform,Healthcare,Europe,Spain,Sofia Martins,Analytics Platform,Referral,Won,Closed,2026-05-26,2026-07-31,82500,100
+BO-1349,Iron Bank,Iron Bank - Consulting,Manufacturing,LATAM,Colombia,Laura Gomez,Consulting,Referral,Lost,Closed,2026-05-27,2026-10-06,24500,0
+BO-1350,Vertex Labs,Vertex Labs - Data Integration,Healthcare,LATAM,Argentina,Laura Gomez,Data Integration,Outbound,Lost,Closed,2026-05-29,2026-06-26,18500,0
+BO-1351,Nova Systems,Nova Systems - Cloud Services,Healthcare,North America,Canada,Valentina Ruiz,Cloud Services,Outbound,Won,Closed,2026-05-29,2026-07-09,40000,100
+BO-1352,Iron Group,Iron Group - Cloud Services,Financial Services,LATAM,Argentina,Andres Rojas,Cloud Services,Inbound Web,Lost,Closed,2026-05-29,2026-07-29,56500,0
+BO-1353,Quantum Logistics,Quantum Logistics - Cloud Services,Telecom,North America,Canada,Emily Carter,Cloud Services,Referral,Won,Closed,2026-06-01,2026-09-17,35500,100
+BO-1354,Silver Health,Silver Health - Consulting,Manufacturing,LATAM,Mexico,Laura Gomez,Consulting,Inbound Web,Lost,Closed,2026-06-02,2026-08-06,34000,0
+BO-1355,Delta Labs,Delta Labs - Support & Training,Logistics,LATAM,Argentina,Andres Rojas,Support & Training,Outbound,Won,Closed,2026-06-02,2026-06-29,9000,100
+BO-1356,Iron Foods,Iron Foods - Analytics Platform,Logistics,Europe,UK,Lucas Pereira,Analytics Platform,Event,Won,Closed,2026-06-04,2026-07-08,88500,100
+BO-1357,Delta Systems,Delta Systems - Analytics Platform,Financial Services,LATAM,Colombia,Laura Gomez,Analytics Platform,Inbound Web,Lost,Closed,2026-06-07,2026-10-27,109500,0
+BO-1358,Summit Systems,Summit Systems - Consulting,Telecom,North America,USA,Emily Carter,Consulting,Inbound Web,Negotiation,Active,2026-06-11,2027-02-23,21000,70
+BO-1359,Vertex Labs,Vertex Labs - Analytics Platform,Manufacturing,LATAM,Mexico,Andres Rojas,Analytics Platform,Inbound Web,Lost,Closed,2026-06-12,2026-09-10,66000,0
+BO-1360,Vertex Motors,Vertex Motors - Data Integration,Energy,APAC,Singapore,James Walker,Data Integration,Outbound,Negotiation,Active,2026-06-12,2027-02-01,39500,70
+BO-1361,Quantum Pharma,Quantum Pharma - Cloud Services,Healthcare,APAC,Singapore,Laura Gomez,Cloud Services,Partner,Lost,Closed,2026-06-15,2026-08-20,49000,0
+BO-1362,Summit Systems,Summit Systems - Data Integration,Telecom,LATAM,Mexico,Laura Gomez,Data Integration,Referral,Negotiation,Active,2026-06-15,2027-03-03,17000,60
+BO-1363,Summit Foods,Summit Foods - Data Integration,Telecom,APAC,Japan,Laura Gomez,Data Integration,Referral,Lost,Closed,2026-06-16,2026-09-04,10000,0
+BO-1364,Delta Pharma,Delta Pharma - Consulting,Financial Services,North America,USA,Valentina Ruiz,Consulting,Inbound Web,Negotiation,Active,2026-06-16,2027-01-16,47500,70
+BO-1365,Lumen Motors,Lumen Motors - Cloud Services,Retail,North America,Canada,Emily Carter,Cloud Services,Referral,Negotiation,Active,2026-06-16,2027-03-09,120000,75
+BO-1366,Terra Telecom,Terra Telecom - Analytics Platform,Retail,LATAM,Mexico,Emily Carter,Analytics Platform,Referral,Open,Active,2026-06-16,2027-03-12,91500,20
+BO-1367,Pacific Labs,Pacific Labs - Cloud Services,Manufacturing,North America,Canada,James Walker,Cloud Services,Inbound Web,Lost,Closed,2026-06-17,2026-10-09,33000,0
+BO-1368,Orion Logistics,Orion Logistics - Data Integration,Financial Services,LATAM,Chile,Daniel Silva,Data Integration,Outbound,Won,Closed,2026-06-19,2026-10-06,17500,100
+BO-1369,Quantum Logistics,Quantum Logistics - Analytics Platform,Financial Services,Europe,Spain,Emily Carter,Analytics Platform,Outbound,Won,Closed,2026-06-19,2026-09-13,169000,100
+BO-1370,Vertex Motors,Vertex Motors - Analytics Platform,Retail,APAC,Australia,James Walker,Analytics Platform,Inbound Web,Won,Closed,2026-06-21,2026-10-20,43500,100
+BO-1371,Lumen Retail,Lumen Retail - Consulting,Logistics,LATAM,Colombia,Daniel Silva,Consulting,Partner,Lost,Closed,2026-06-21,2026-10-12,17500,0
+BO-1372,Pacific Labs,Pacific Labs - Cloud Services,Energy,North America,Canada,Valentina Ruiz,Cloud Services,Referral,Won,Closed,2026-06-28,2026-09-14,25500,100
+BO-1373,Pacific Retail,Pacific Retail - Support & Training,Telecom,LATAM,Chile,Andres Rojas,Support & Training,Inbound Web,Open,Active,2026-06-28,2027-01-06,10000,10
+BO-1374,Lumen Telecom,Lumen Telecom - Cloud Services,Logistics,North America,Canada,Emily Carter,Cloud Services,Referral,Open,Active,2026-06-30,2027-03-30,119000,30
+BO-1375,Nova Labs,Nova Labs - Cloud Services,Telecom,APAC,Japan,James Walker,Cloud Services,Outbound,Lost,Closed,2026-06-30,2026-08-25,28000,0
+BO-1376,Pacific Labs,Pacific Labs - Cloud Services,Energy,Europe,Spain,James Walker,Cloud Services,Event,Negotiation,Active,2026-07-02,2027-03-09,64500,70
+BO-1377,Lumen Telecom,Lumen Telecom - Consulting,Manufacturing,Europe,Portugal,Sofia Martins,Consulting,Event,Won,Closed,2026-07-05,2026-11-20,15500,100
+BO-1378,Delta Labs,Delta Labs - Cloud Services,Manufacturing,LATAM,Colombia,Andres Rojas,Cloud Services,Referral,Negotiation,Active,2026-07-05,2027-02-24,127500,60
+BO-1379,Delta Motors,Delta Motors - Data Integration,Energy,Europe,Germany,Lucas Pereira,Data Integration,Outbound,Negotiation,Active,2026-07-07,2027-03-04,24500,70
+BO-1380,Orion Bank,Orion Bank - Analytics Platform,Energy,Europe,Germany,Sofia Martins,Analytics Platform,Referral,Lost,Closed,2026-07-07,2026-10-06,123000,0
+BO-1381,Vertex Labs,Vertex Labs - Consulting,Energy,Europe,Spain,Sofia Martins,Consulting,Inbound Web,Won,Closed,2026-07-07,2026-08-30,22500,100
+BO-1382,Blue Retail,Blue Retail - Data Integration,Energy,North America,Canada,James Walker,Data Integration,Referral,Open,Active,2026-07-11,2027-04-11,134000,30
+BO-1383,Cobalt Logistics,Cobalt Logistics - Consulting,Retail,North America,USA,Emily Carter,Consulting,Referral,Negotiation,Active,2026-07-11,2027-01-02,4500,70
+BO-1384,Blue Group,Blue Group - Cloud Services,Financial Services,LATAM,Mexico,Daniel Silva,Cloud Services,Referral,Lost,Closed,2026-07-13,2026-10-13,82500,0
+BO-1385,Delta Systems,Delta Systems - Analytics Platform,Manufacturing,North America,USA,Valentina Ruiz,Analytics Platform,Inbound Web,Lost,Closed,2026-07-16,2026-10-02,27500,0
+BO-1386,Terra Systems,Terra Systems - Cloud Services,Financial Services,LATAM,Brazil,Valentina Ruiz,Cloud Services,Outbound,Negotiation,Active,2026-07-17,2027-01-25,42000,75
+BO-1387,Vertex Pharma,Vertex Pharma - Analytics Platform,Retail,North America,USA,Valentina Ruiz,Analytics Platform,Inbound Web,Won,Closed,2026-07-18,2026-09-14,46500,100
+BO-1388,Summit Telecom,Summit Telecom - Analytics Platform,Telecom,LATAM,Brazil,Daniel Silva,Analytics Platform,Referral,Open,Active,2026-07-19,2027-03-12,55000,30
+BO-1389,Lumen Motors,Lumen Motors - Consulting,Manufacturing,APAC,Japan,Daniel Silva,Consulting,Partner,Won,Closed,2026-07-19,2026-10-16,35500,100
+BO-1390,Silver Group,Silver Group - Data Integration,Energy,LATAM,Chile,Laura Gomez,Data Integration,Outbound,Won,Closed,2026-07-20,2026-11-17,21000,100
+BO-1391,Delta Pharma,Delta Pharma - Cloud Services,Manufacturing,LATAM,Colombia,Andres Rojas,Cloud Services,Referral,Negotiation,Active,2026-07-20,2027-04-03,27000,75
+BO-1392,Quantum Pharma,Quantum Pharma - Data Integration,Retail,LATAM,Colombia,Andres Rojas,Data Integration,Inbound Web,Negotiation,Active,2026-07-20,2027-02-04,32500,75
+BO-1393,Blue Retail,Blue Retail - Support & Training,Telecom,LATAM,Argentina,Andres Rojas,Support & Training,Referral,Negotiation,Active,2026-07-23,2027-02-16,10500,70
+BO-1394,Nova Labs,Nova Labs - Cloud Services,Energy,LATAM,Mexico,Daniel Silva,Cloud Services,Referral,Lost,Closed,2026-07-24,2026-10-14,17500,0
+BO-1395,Pacific Labs,Pacific Labs - Consulting,Logistics,Europe,Portugal,Lucas Pereira,Consulting,Partner,Negotiation,Active,2026-07-25,2027-04-08,23500,75
+BO-1396,Lumen Foods,Lumen Foods - Analytics Platform,Healthcare,North America,USA,Valentina Ruiz,Analytics Platform,Partner,Negotiation,Active,2026-07-25,2027-03-23,31500,60
+BO-1397,Nova Labs,Nova Labs - Consulting,Retail,APAC,Singapore,James Walker,Consulting,Referral,Lost,Closed,2026-07-25,2026-08-22,43500,0
+BO-1398,Cobalt Logistics,Cobalt Logistics - Support & Training,Manufacturing,LATAM,Brazil,Daniel Silva,Support & Training,Inbound Web,Negotiation,Active,2026-07-26,2027-02-26,8000,70
+BO-1399,Harbor Telecom,Harbor Telecom - Consulting,Energy,North America,Canada,Valentina Ruiz,Consulting,Partner,Won,Closed,2026-07-27,2026-11-21,8500,100
+BO-1400,Silver Retail,Silver Retail - Consulting,Manufacturing,North America,USA,Daniel Silva,Consulting,Outbound,Open,Active,2026-07-28,2027-03-09,20500,30
+BO-1401,Lumen Motors,Lumen Motors - Consulting,Manufacturing,Europe,UK,Sofia Martins,Consulting,Partner,Negotiation,Active,2026-07-28,2027-01-07,28000,75
+BO-1402,Delta Logistics,Delta Logistics - Consulting,Healthcare,LATAM,Colombia,Laura Gomez,Consulting,Partner,Lost,Closed,2026-07-29,2026-10-31,8500,0
+BO-1403,Nova Systems,Nova Systems - Support & Training,Retail,North America,Canada,Emily Carter,Support & Training,Referral,Negotiation,Active,2026-07-29,2027-01-21,6000,75
+BO-1404,Orion Systems,Orion Systems - Cloud Services,Logistics,North America,USA,Valentina Ruiz,Cloud Services,Inbound Web,Lost,Closed,2026-07-29,2026-11-04,148500,0
+BO-1405,Delta Retail,Delta Retail - Cloud Services,Logistics,LATAM,Colombia,Daniel Silva,Cloud Services,Inbound Web,Negotiation,Active,2026-07-31,2027-01-19,33500,75
+BO-1406,Cobalt Logistics,Cobalt Logistics - Cloud Services,Manufacturing,APAC,Singapore,James Walker,Cloud Services,Referral,Negotiation,Active,2026-08-03,2027-03-31,7000,70
+BO-1407,Pacific Retail,Pacific Retail - Data Integration,Healthcare,Europe,Spain,Sofia Martins,Data Integration,Partner,Won,Closed,2026-08-03,2026-11-10,18500,100
+BO-1408,Orion Bank,Orion Bank - Consulting,Retail,LATAM,Brazil,Andres Rojas,Consulting,Event,Lost,Closed,2026-08-03,2026-09-06,11500,0
+BO-1409,Lumen Foods,Lumen Foods - Cloud Services,Manufacturing,LATAM,Chile,Andres Rojas,Cloud Services,Referral,Negotiation,Active,2026-08-04,2027-02-15,78000,70
+BO-1410,Terra Telecom,Terra Telecom - Cloud Services,Financial Services,APAC,Australia,James Walker,Cloud Services,Partner,Won,Closed,2026-08-04,2026-11-23,78500,100
+BO-1411,Delta Labs,Delta Labs - Cloud Services,Logistics,Europe,Portugal,Lucas Pereira,Cloud Services,Referral,Negotiation,Active,2026-08-05,2027-03-10,47000,75
+BO-1412,Orion Logistics,Orion Logistics - Cloud Services,Energy,LATAM,Colombia,Andres Rojas,Cloud Services,Event,Won,Closed,2026-08-05,2026-11-13,47000,100
+BO-1413,Blue Group,Blue Group - Data Integration,Financial Services,LATAM,Argentina,Daniel Silva,Data Integration,Inbound Web,Open,Active,2026-08-06,2027-02-10,66500,20
+BO-1414,Cobalt Bank,Cobalt Bank - Analytics Platform,Telecom,LATAM,Colombia,Laura Gomez,Analytics Platform,Inbound Web,Lost,Closed,2026-08-07,2026-11-07,48000,0
+BO-1415,Terra Systems,Terra Systems - Analytics Platform,Manufacturing,LATAM,Chile,Andres Rojas,Analytics Platform,Inbound Web,Open,Active,2026-08-09,2027-02-23,220500,40
+BO-1416,Pacific Systems,Pacific Systems - Analytics Platform,Energy,LATAM,Colombia,Daniel Silva,Analytics Platform,Outbound,Lost,Closed,2026-08-10,2026-10-12,144000,0
+BO-1417,Andes Foods,Andes Foods - Cloud Services,Energy,LATAM,Chile,Valentina Ruiz,Cloud Services,Partner,Negotiation,Active,2026-08-11,2027-03-22,16500,70
+BO-1418,Quantum Pharma,Quantum Pharma - Cloud Services,Retail,North America,Canada,Lucas Pereira,Cloud Services,Referral,Open,Active,2026-08-11,2027-03-13,20500,20
+BO-1419,Lumen Motors,Lumen Motors - Data Integration,Telecom,Europe,Germany,Emily Carter,Data Integration,Referral,Negotiation,Active,2026-08-13,2027-02-04,25500,60
+BO-1420,Quantum Logistics,Quantum Logistics - Analytics Platform,Telecom,APAC,Japan,James Walker,Analytics Platform,Outbound,Open,Active,2026-08-16,2027-03-10,152000,30
+BO-1421,Delta Logistics,Delta Logistics - Data Integration,Financial Services,Europe,Portugal,Sofia Martins,Data Integration,Inbound Web,Won,Closed,2026-08-18,2026-11-10,30000,100
+BO-1422,Atlas Systems,Atlas Systems - Cloud Services,Manufacturing,LATAM,Colombia,Laura Gomez,Cloud Services,Referral,Won,Closed,2026-08-20,2026-11-05,43500,100
+BO-1423,Delta Health,Delta Health - Analytics Platform,Healthcare,North America,USA,Emily Carter,Analytics Platform,Outbound,Open,Active,2026-08-20,2027-04-10,17000,40
+BO-1424,Summit Telecom,Summit Telecom - Cloud Services,Telecom,LATAM,Chile,Laura Gomez,Cloud Services,Partner,Won,Closed,2026-08-21,2026-10-30,55000,100
+BO-1425,Lumen Foods,Lumen Foods - Consulting,Manufacturing,Europe,Spain,Andres Rojas,Consulting,Inbound Web,Negotiation,Active,2026-08-24,2027-02-17,38500,60
+BO-1426,Delta Foods,Delta Foods - Data Integration,Financial Services,LATAM,Argentina,Daniel Silva,Data Integration,Outbound,Negotiation,Active,2026-08-24,2027-01-18,32500,60
+BO-1427,Iron Foods,Iron Foods - Analytics Platform,Energy,LATAM,Chile,Daniel Silva,Analytics Platform,Inbound Web,Lost,Closed,2026-08-24,2026-11-11,59000,0
+BO-1428,Vertex Pharma,Vertex Pharma - Data Integration,Financial Services,LATAM,Colombia,Daniel Silva,Data Integration,Event,Won,Closed,2026-08-27,2026-12-02,10500,100
+BO-1429,Orion Logistics,Orion Logistics - Cloud Services,Healthcare,LATAM,Chile,Laura Gomez,Cloud Services,Event,Negotiation,Active,2026-08-27,2027-02-03,62500,60
+BO-1430,Orion Health,Orion Health - Analytics Platform,Healthcare,Europe,Germany,Lucas Pereira,Analytics Platform,Partner,Open,Active,2026-08-27,2027-01-10,69500,40
+BO-1431,Nova Group,Nova Group - Cloud Services,Energy,LATAM,Chile,Andres Rojas,Cloud Services,Referral,Lost,Closed,2026-08-31,2026-10-13,36500,0
+BO-1432,Atlas Systems,Atlas Systems - Support & Training,Retail,LATAM,Mexico,Laura Gomez,Support & Training,Partner,Negotiation,Active,2026-09-01,2027-02-01,5500,60
+BO-1433,Cobalt Group,Cobalt Group - Support & Training,Energy,LATAM,Chile,Daniel Silva,Support & Training,Referral,Negotiation,Active,2026-09-01,2027-01-20,5000,70
+BO-1434,Iron Foods,Iron Foods - Support & Training,Manufacturing,APAC,Singapore,Daniel Silva,Support & Training,Partner,Negotiation,Active,2026-09-02,2027-02-07,4000,75
+BO-1435,Summit Foods,Summit Foods - Consulting,Healthcare,LATAM,Argentina,Laura Gomez,Consulting,Inbound Web,Open,Active,2026-09-03,2027-02-03,11000,30
+BO-1436,Delta Logistics,Delta Logistics - Consulting,Financial Services,North America,Canada,Valentina Ruiz,Consulting,Inbound Web,Negotiation,Active,2026-09-03,2027-01-12,61500,60
+BO-1437,Silver Retail,Silver Retail - Data Integration,Logistics,North America,USA,Valentina Ruiz,Data Integration,Partner,Negotiation,Active,2026-09-04,2027-01-19,33000,60
+BO-1438,Cobalt Bank,Cobalt Bank - Cloud Services,Healthcare,LATAM,Argentina,Andres Rojas,Cloud Services,Outbound,Won,Closed,2026-09-04,2026-11-23,210500,100
+BO-1439,Silver Group,Silver Group - Consulting,Logistics,Europe,Portugal,Laura Gomez,Consulting,Inbound Web,Negotiation,Active,2026-09-04,2026-12-30,38500,75
+BO-1440,Lumen Retail,Lumen Retail - Cloud Services,Energy,LATAM,Argentina,Andres Rojas,Cloud Services,Referral,Lost,Closed,2026-09-05,2026-12-08,14000,0
+BO-1441,Delta Motors,Delta Motors - Data Integration,Logistics,APAC,Australia,James Walker,Data Integration,Event,Won,Closed,2026-09-05,2026-12-13,86000,100
+BO-1442,Delta Pharma,Delta Pharma - Data Integration,Financial Services,LATAM,Brazil,Andres Rojas,Data Integration,Inbound Web,Lost,Closed,2026-09-07,2026-11-07,61000,0
+BO-1443,Iron Bank,Iron Bank - Analytics Platform,Healthcare,North America,USA,Emily Carter,Analytics Platform,Inbound Web,Negotiation,Active,2026-09-08,2027-01-01,72500,70
+BO-1444,Nova Pharma,Nova Pharma - Cloud Services,Telecom,Europe,Germany,Lucas Pereira,Cloud Services,Outbound,Negotiation,Active,2026-09-09,2027-03-21,56500,60
+BO-1445,Quantum Pharma,Quantum Pharma - Consulting,Healthcare,North America,USA,Valentina Ruiz,Consulting,Referral,Open,Active,2026-09-09,2027-02-09,12000,30
+BO-1446,Delta Health,Delta Health - Analytics Platform,Energy,LATAM,Argentina,Laura Gomez,Analytics Platform,Partner,Won,Closed,2026-09-10,2026-10-25,29000,100
+BO-1447,Quantum Pharma,Quantum Pharma - Consulting,Energy,Europe,Portugal,Lucas Pereira,Consulting,Event,Won,Closed,2026-09-11,2026-11-08,29000,100
+BO-1448,Cobalt Logistics,Cobalt Logistics - Cloud Services,Telecom,LATAM,Brazil,Laura Gomez,Cloud Services,Referral,Lost,Closed,2026-09-13,2026-10-15,19000,0
+BO-1449,Vertex Pharma,Vertex Pharma - Consulting,Energy,LATAM,Mexico,Daniel Silva,Consulting,Referral,Lost,Closed,2026-09-14,2026-10-16,38500,0
+BO-1450,Nova Pharma,Nova Pharma - Consulting,Manufacturing,LATAM,Brazil,Valentina Ruiz,Consulting,Inbound Web,Open,Active,2026-09-18,2027-02-21,9500,20
+BO-1451,Delta Systems,Delta Systems - Support & Training,Healthcare,Europe,Portugal,Lucas Pereira,Support & Training,Referral,Negotiation,Active,2026-09-20,2027-02-27,4500,60
+BO-1452,Iron Bank,Iron Bank - Cloud Services,Financial Services,Europe,Germany,Sofia Martins,Cloud Services,Referral,Lost,Closed,2026-09-20,2026-10-21,43500,0
+BO-1453,Delta Retail,Delta Retail - Support & Training,Telecom,North America,USA,Valentina Ruiz,Support & Training,Inbound Web,Won,Closed,2026-09-20,2026-10-25,19500,100
+BO-1454,Pacific Retail,Pacific Retail - Data Integration,Logistics,LATAM,Argentina,Laura Gomez,Data Integration,Inbound Web,Negotiation,Active,2026-09-21,2027-01-09,100500,70
+BO-1455,Cobalt Bank,Cobalt Bank - Support & Training,Energy,North America,USA,James Walker,Support & Training,Outbound,Negotiation,Active,2026-09-21,2027-01-05,8000,60
+BO-1456,Vertex Motors,Vertex Motors - Consulting,Healthcare,North America,Canada,Valentina Ruiz,Consulting,Inbound Web,Open,Active,2026-09-23,2027-02-04,19500,10
+BO-1457,Terra Systems,Terra Systems - Analytics Platform,Retail,LATAM,Colombia,Laura Gomez,Analytics Platform,Inbound Web,Open,Active,2026-09-23,2027-02-10,49000,40
+BO-1458,Iron Group,Iron Group - Consulting,Logistics,LATAM,Brazil,Laura Gomez,Consulting,Partner,Lost,Closed,2026-09-25,2026-11-03,18500,0
+BO-1459,Delta Foods,Delta Foods - Analytics Platform,Logistics,North America,USA,Emily Carter,Analytics Platform,Partner,Open,Active,2026-09-29,2027-03-18,19000,40
+BO-1460,Silver Group,Silver Group - Data Integration,Manufacturing,LATAM,Colombia,Daniel Silva,Data Integration,Inbound Web,Negotiation,Active,2026-09-30,2027-02-15,57000,60
+BO-1461,Pacific Labs,Pacific Labs - Analytics Platform,Retail,LATAM,Mexico,Andres Rojas,Analytics Platform,Inbound Web,Lost,Closed,2026-10-01,2026-12-13,400000,0
+BO-1462,Delta Motors,Delta Motors - Cloud Services,Energy,APAC,Australia,Emily Carter,Cloud Services,Inbound Web,Negotiation,Active,2026-10-03,2027-02-20,130000,60
+BO-1463,Delta Foods,Delta Foods - Data Integration,Retail,Europe,UK,Andres Rojas,Data Integration,Outbound,Lost,Closed,2026-10-03,2026-12-08,18000,0
+BO-1464,Blue Retail,Blue Retail - Cloud Services,Healthcare,LATAM,Argentina,Daniel Silva,Cloud Services,Inbound Web,Negotiation,Active,2026-10-06,2027-03-10,102500,60
+BO-1465,Atlas Systems,Atlas Systems - Support & Training,Manufacturing,North America,USA,Emily Carter,Support & Training,Outbound,Negotiation,Active,2026-10-07,2027-04-12,3000,70
+BO-1466,Blue Pharma,Blue Pharma - Analytics Platform,Logistics,North America,USA,Sofia Martins,Analytics Platform,Referral,Negotiation,Active,2026-10-07,2027-03-11,41500,75
+BO-1467,Pacific Logistics,Pacific Logistics - Analytics Platform,Financial Services,North America,USA,Emily Carter,Analytics Platform,Referral,Negotiation,Active,2026-10-08,2027-04-02,60500,70
+BO-1468,Iron Group,Iron Group - Data Integration,Healthcare,North America,Canada,Emily Carter,Data Integration,Partner,Won,Closed,2026-10-12,2026-11-11,17500,100
+BO-1469,Nova Pharma,Nova Pharma - Analytics Platform,Retail,APAC,Australia,James Walker,Analytics Platform,Inbound Web,Negotiation,Active,2026-10-12,2027-02-09,50500,70
+BO-1470,Lumen Health,Lumen Health - Data Integration,Logistics,LATAM,Argentina,Andres Rojas,Data Integration,Inbound Web,Open,Active,2026-10-14,2027-03-31,23000,30
+BO-1471,Blue Group,Blue Group - Cloud Services,Manufacturing,LATAM,Argentina,Sofia Martins,Cloud Services,Inbound Web,Open,Active,2026-10-17,2027-03-11,50000,10
+BO-1472,Summit Foods,Summit Foods - Consulting,Telecom,LATAM,Chile,Andres Rojas,Consulting,Inbound Web,Negotiation,Active,2026-10-18,2027-03-13,15000,70
+BO-1473,Terra Telecom,Terra Telecom - Consulting,Financial Services,LATAM,Mexico,Laura Gomez,Consulting,Inbound Web,Lost,Closed,2026-10-19,2026-11-19,22000,0
+BO-1474,Summit Retail,Summit Retail - Data Integration,Manufacturing,Europe,Germany,Sofia Martins,Data Integration,Event,Open,Active,2026-10-20,2027-02-14,31500,30
+BO-1475,Pacific Energy,Pacific Energy - Data Integration,Healthcare,Europe,Portugal,Sofia Martins,Data Integration,Event,Open,Active,2026-10-22,2027-03-28,18000,30
+BO-1476,Nova Group,Nova Group - Consulting,Energy,APAC,Singapore,Valentina Ruiz,Consulting,Event,Open,Active,2026-10-24,2027-03-08,24000,30
+BO-1477,Cobalt Logistics,Cobalt Logistics - Cloud Services,Logistics,North America,Canada,Emily Carter,Cloud Services,Inbound Web,Negotiation,Active,2026-10-26,2027-02-15,58000,75
+BO-1478,Silver Health,Silver Health - Cloud Services,Telecom,Europe,Spain,Lucas Pereira,Cloud Services,Partner,Open,Active,2026-10-27,2027-02-21,41000,30
+BO-1479,Vertex Pharma,Vertex Pharma - Analytics Platform,Logistics,Europe,Germany,Lucas Pereira,Analytics Platform,Inbound Web,Negotiation,Active,2026-10-27,2027-04-04,99500,70
+BO-1480,Orion Health,Orion Health - Support & Training,Financial Services,LATAM,Mexico,Andres Rojas,Support & Training,Inbound Web,Negotiation,Active,2026-10-28,2027-01-28,8000,60
+BO-1481,Delta Systems,Delta Systems - Data Integration,Energy,APAC,Australia,Andres Rojas,Data Integration,Inbound Web,Negotiation,Active,2026-10-28,2027-01-19,16000,60
+BO-1482,Nova Pharma,Nova Pharma - Support & Training,Financial Services,North America,Canada,Emily Carter,Support & Training,Partner,Negotiation,Active,2026-10-30,2027-02-22,5500,75
+BO-1483,Quantum Logistics,Quantum Logistics - Cloud Services,Financial Services,North America,USA,Emily Carter,Cloud Services,Referral,Open,Active,2026-10-31,2027-03-18,44500,20
+BO-1484,Vertex Motors,Vertex Motors - Data Integration,Telecom,North America,USA,Emily Carter,Data Integration,Partner,Negotiation,Active,2026-11-02,2027-02-21,28500,60
+BO-1485,Lumen Health,Lumen Health - Data Integration,Manufacturing,APAC,Japan,Laura Gomez,Data Integration,Inbound Web,Open,Active,2026-11-03,2027-02-26,50500,20
+BO-1486,Delta Motors,Delta Motors - Cloud Services,Telecom,North America,USA,Daniel Silva,Cloud Services,Referral,Negotiation,Active,2026-11-04,2027-03-25,17000,75
+BO-1487,Orion Labs,Orion Labs - Consulting,Logistics,LATAM,Mexico,Andres Rojas,Consulting,Inbound Web,Open,Active,2026-11-04,2027-02-09,33000,20
+BO-1488,Blue Telecom,Blue Telecom - Cloud Services,Logistics,Europe,Spain,Sofia Martins,Cloud Services,Inbound Web,Negotiation,Active,2026-11-06,2027-01-25,31500,60
+BO-1489,Vertex Pharma,Vertex Pharma - Cloud Services,Energy,North America,Canada,Emily Carter,Cloud Services,Partner,Open,Active,2026-11-07,2027-02-22,40000,20
+BO-1490,Orion Health,Orion Health - Support & Training,Energy,LATAM,Brazil,Daniel Silva,Support & Training,Inbound Web,Open,Active,2026-11-09,2027-03-01,20500,30
+BO-1491,Nova Foods,Nova Foods - Cloud Services,Financial Services,LATAM,Mexico,Laura Gomez,Cloud Services,Event,Won,Closed,2026-11-10,2026-12-12,60000,100
+BO-1492,Lumen Motors,Lumen Motors - Data Integration,Energy,APAC,Australia,James Walker,Data Integration,Partner,Won,Closed,2026-11-10,2026-12-13,74500,100
+BO-1493,Blue Health,Blue Health - Analytics Platform,Energy,North America,USA,Valentina Ruiz,Analytics Platform,Referral,Negotiation,Active,2026-11-11,2027-02-06,134000,70
+BO-1494,Cobalt Bank,Cobalt Bank - Analytics Platform,Manufacturing,Europe,Portugal,Laura Gomez,Analytics Platform,Referral,Open,Active,2026-11-12,2027-03-26,89500,40
+BO-1495,Andes Foods,Andes Foods - Analytics Platform,Healthcare,LATAM,Chile,Laura Gomez,Analytics Platform,Outbound,Negotiation,Active,2026-11-13,2027-01-08,25000,60
+BO-1496,Terra Telecom,Terra Telecom - Consulting,Manufacturing,APAC,Japan,James Walker,Consulting,Partner,Open,Active,2026-11-14,2027-03-10,27000,40
+BO-1497,Nova Pharma,Nova Pharma - Analytics Platform,Telecom,North America,Canada,Andres Rojas,Analytics Platform,Partner,Negotiation,Active,2026-11-14,2027-02-24,75000,75
+BO-1498,Lumen Foods,Lumen Foods - Analytics Platform,Healthcare,North America,USA,Valentina Ruiz,Analytics Platform,Outbound,Won,Closed,2026-11-16,2026-12-13,99500,100
+BO-1499,Iron Bank,Iron Bank - Analytics Platform,Energy,North America,Canada,Daniel Silva,Analytics Platform,Inbound Web,Negotiation,Active,2026-11-18,2027-01-29,58500,75
+BO-1500,Nova Labs,Nova Labs - Analytics Platform,Logistics,LATAM,Mexico,Andres Rojas,Analytics Platform,Outbound,Lost,Closed,2026-11-18,2026-12-15,60000,0
+BO-1501,Blue Telecom,Blue Telecom - Analytics Platform,Manufacturing,Europe,UK,Sofia Martins,Analytics Platform,Referral,Open,Active,2026-11-18,2027-01-21,53000,40
+BO-1502,Orion Labs,Orion Labs - Cloud Services,Manufacturing,LATAM,Mexico,Laura Gomez,Cloud Services,Referral,Negotiation,Active,2026-11-19,2027-03-30,18500,70
+BO-1503,Lumen Health,Lumen Health - Support & Training,Financial Services,LATAM,Chile,Daniel Silva,Support & Training,Inbound Web,Open,Active,2026-11-23,2027-01-30,4000,30
+BO-1504,Vertex Labs,Vertex Labs - Analytics Platform,Telecom,North America,Canada,Valentina Ruiz,Analytics Platform,Partner,Open,Active,2026-11-24,2027-02-24,82000,20
+BO-1505,Orion Group,Orion Group - Consulting,Financial Services,LATAM,Mexico,Daniel Silva,Consulting,Event,Negotiation,Active,2026-11-27,2027-01-19,9000,75
+BO-1506,Quantum Group,Quantum Group - Cloud Services,Energy,Europe,Spain,Lucas Pereira,Cloud Services,Inbound Web,Negotiation,Active,2026-11-27,2027-03-27,34000,70
+BO-1507,Atlas Systems,Atlas Systems - Cloud Services,Energy,LATAM,Brazil,Andres Rojas,Cloud Services,Inbound Web,Lost,Closed,2026-11-27,2026-12-05,37000,0
+BO-1508,Lumen Health,Lumen Health - Support & Training,Manufacturing,LATAM,Argentina,Andres Rojas,Support & Training,Inbound Web,Open,Active,2026-11-28,2027-01-18,18000,30
+BO-1509,Nova Group,Nova Group - Consulting,Financial Services,LATAM,Chile,Sofia Martins,Consulting,Inbound Web,Open,Active,2026-11-29,2027-02-27,17500,10
+BO-1510,Delta Motors,Delta Motors - Analytics Platform,Manufacturing,APAC,Singapore,Laura Gomez,Analytics Platform,Outbound,Open,Active,2026-11-29,2027-02-17,75500,30
+BO-1511,Silver Retail,Silver Retail - Analytics Platform,Manufacturing,LATAM,Argentina,Daniel Silva,Analytics Platform,Partner,Negotiation,Active,2026-11-29,2027-03-13,95000,70
+BO-1512,Pacific Retail,Pacific Retail - Cloud Services,Manufacturing,LATAM,Argentina,Laura Gomez,Cloud Services,Partner,Negotiation,Active,2026-11-30,2027-02-05,49500,75
+BO-1513,Quantum Logistics,Quantum Logistics - Cloud Services,Logistics,LATAM,Chile,Andres Rojas,Cloud Services,Referral,Open,Active,2026-12-01,2027-01-10,23000,30
+BO-1514,Delta Labs,Delta Labs - Cloud Services,Retail,APAC,Australia,Emily Carter,Cloud Services,Partner,Open,Active,2026-12-03,2027-01-03,31000,30
+BO-1515,Cobalt Group,Cobalt Group - Analytics Platform,Retail,LATAM,Chile,Andres Rojas,Analytics Platform,Referral,Negotiation,Active,2026-12-04,2027-01-26,139000,60
+BO-1516,Quantum Logistics,Quantum Logistics - Cloud Services,Energy,North America,Canada,Laura Gomez,Cloud Services,Outbound,Open,Active,2026-12-05,2027-04-09,102500,30
+BO-1517,Nova Labs,Nova Labs - Consulting,Energy,North America,USA,Emily Carter,Consulting,Inbound Web,Open,Active,2026-12-09,2027-03-30,13000,30
+BO-1518,Orion Labs,Orion Labs - Cloud Services,Energy,North America,Canada,Valentina Ruiz,Cloud Services,Inbound Web,Open,Active,2026-12-09,2027-01-06,56000,20
+BO-1519,Orion Group,Orion Group - Data Integration,Healthcare,North America,USA,Valentina Ruiz,Data Integration,Referral,Open,Active,2026-12-10,2027-04-01,144000,40
+BO-1520,Pacific Systems,Pacific Systems - Analytics Platform,Healthcare,APAC,Australia,James Walker,Analytics Platform,Outbound,Negotiation,Active,2026-12-13,2027-04-10,13500,70

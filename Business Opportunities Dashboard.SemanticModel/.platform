@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Business Opportunities Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "b16a7a84-7914-4d6b-8365-684bf67706a0"
+  }
+}
