@@ -2,6 +2,8 @@
 
 ![Dashboard preview](dashboard-preview.png)
 
+[Watch the 17-second demo video](media/dashboard-demo.mp4)
+
 Free Power BI template to track a commercial pipeline (business opportunities / commercial leads).
 **All data is fictional**: 520 opportunities, 8 made-up sales agents (KAMs), Jan 2025 to Dec 2026.
 
